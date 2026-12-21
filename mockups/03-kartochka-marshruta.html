@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор ПДРЕ — Карточка маршрута</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ПД</div>Калькулятор ПДРЕ</div>
+    <p class="brand-sub">ФГБУ «НП „Таёжный“»</p>
+    <nav class="nav">
+      <a href="01-dashboard.html">Главная</a>
+      <a class="active" href="02-reestr-obektov.html">Реестр объектов</a>
+      <a href="04-master-be.html">Расчёты ПДРЕ</a>
+      <a href="#">Первичные данные</a>
+      <a href="#">Документы</a>
+      <div class="section">Администрирование</div>
+      <a href="07-spravochniki.html">Справочники и методика</a>
+      <a href="#">Пользователи</a>
+    </nav>
+    <div class="user"><b>Иванова А. С.</b>Исполнитель · отдел экотуризма</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="crumbs"><a href="02-reestr-obektov.html">Реестр объектов</a> / М-03</div>
+      <div class="actions"><a class="btn" href="#">Отмена</a><a class="btn primary" href="#">Сохранить</a></div>
+    </div>
+    <h1>Хребтовый поход (4 дня)</h1>
+    <p class="lead">Линейный туристский объект (туристский маршрут), п. 2 ПП РФ № 1811</p>
+
+    <div class="tabs"><a class="active" href="#">Параметры</a><a href="#">Трек и карта</a><a href="#">Документы (3)</a><a href="#">История расчётов</a></div>
+
+    <div class="grid grid-main">
+      <div class="card">
+        <h2>Общие параметры</h2>
+        <div class="grid grid-3">
+          <div class="field"><label>Функциональная зона</label><select class="input"><option>Особо охраняемая зона (Iz = 2)</option></select></div>
+          <div class="field"><label>Режим доступа (выбор формулы БЕ)</label>
+            <select class="input"><option>Автономный многодневный — п. 17 (qp3)</option><option>Без ограничения времени — п. 14 (qp1)</option><option>Фиксированное время — п. 15 (qp2)</option></select></div>
+          <div class="field"><label>Дней на маршруте, t<sub>p</sub></label><input class="input" value="4"></div>
+          <div class="field"><label>Средний размер группы GS, чел. (с сопровождающими)</label><input class="input" value="10"></div>
+          <div class="field"><label>Время доступности Ts, ч</label><input class="input" value="12"></div>
+          <div class="field"><label>Сезон эксплуатации</label><input class="input" value="01.05 — 30.09"></div>
+        </div>
+
+        <h2 style="margin-top:10px">Однодневные участки (p)</h2>
+        <table>
+          <thead><tr><th>p</th><th>Участок</th><th class="num">DT<sub>p</sub>, км</th><th class="num">DG<sub>p</sub>, км</th><th class="num">Td<sub>p</sub>, ч</th><th class="num">v<sub>p</sub>, км/ч</th><th class="num">g<sub>p</sub></th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Кордон Берёзовый — пер. Северный</td><td class="num">16,0</td><td class="num">2,0</td><td class="num">8,0</td><td class="num">2,0</td><td class="num">5</td></tr>
+            <tr><td>2</td><td>пер. Северный — оз. Верхнее</td><td class="num">14,0</td><td class="num">2,0</td><td class="num">7,0</td><td class="num">2,0</td><td class="num">6</td></tr>
+            <tr><td>3</td><td>оз. Верхнее — г. Острая</td><td class="num">12,0</td><td class="num">2,0</td><td class="num">8,0</td><td class="num">1,5</td><td class="num"><b>4</b></td></tr>
+            <tr><td>4</td><td>г. Острая — кордон Каменный</td><td class="num">16,0</td><td class="num">2,0</td><td class="num">7,0</td><td class="num">2,3</td><td class="num">6</td></tr>
+          </tbody>
+        </table>
+        <a class="btn ghost" href="#" style="margin-top:8px">+ Добавить участок</a>
+      </div>
+
+      <div class="card">
+        <h2>Предпросмотр БЕ</h2>
+        <div class="ref">п. 16: g<sub>p</sub> = ⌊v<sub>p</sub>·(Ts − Td<sub>p</sub>) / DG<sub>p</sub>⌋ + 1</div>
+        <div class="formula">g₃ = ⌊1,5 × (12 − 8) / 2⌋ + 1 = <span class="res">4</span></div>
+        <div class="ref">п. 17: BCC<sub>qp3</sub> = g<sub>p min</sub> × GS × t</div>
+        <div class="formula">BCC = 4 × 10 × 153 = <span class="res">6 120</span> чел./сезон</div>
+        <div class="note info">t = 153 дня — из текущего черновика «Расчёт 2027». В карточке объекта это только предпросмотр.</div>
+        <div class="note warn">Узкое место — участок 3 (g = 4). Уменьшение DG<sub>p</sub> до 1,5 км даст g = 5 — проверьте обоснование расстояния между группами.</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

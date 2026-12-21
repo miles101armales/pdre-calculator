@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор ПДРЕ — Главная</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ПД</div>Калькулятор ПДРЕ</div>
+    <p class="brand-sub">ФГБУ «НП „Таёжный“»</p>
+    <nav class="nav">
+      <a class="active" href="01-dashboard.html">Главная</a>
+      <a href="02-reestr-obektov.html">Реестр объектов</a>
+      <a href="04-master-be.html">Расчёты ПДРЕ</a>
+      <a href="#">Первичные данные</a>
+      <a href="#">Документы</a>
+      <div class="section">Администрирование</div>
+      <a href="07-spravochniki.html">Справочники и методика</a>
+      <a href="#">Пользователи</a>
+    </nav>
+    <div class="user"><b>Иванова А. С.</b>Исполнитель · отдел экотуризма</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="crumbs">Главная</div>
+      <select class="area-select"><option>Национальный парк «Таёжный»</option></select>
+    </div>
+    <h1>Добрый вечер, Анна Сергеевна</h1>
+    <p class="lead">Сводка по ПДРЕ национального парка «Таёжный». Действующая методика: ПП РФ № 1811 + Приказ Минприроды № 688 от 08.12.2025.</p>
+
+    <div class="grid grid-4">
+      <div class="card kpi"><div class="label">ПДРЕ ООПТ (утверждена, сезон 2026)</div><div class="value">48 310</div><div class="hint">чел./сезон · ≈ 316 чел./сут.</div></div>
+      <div class="card kpi"><div class="label">Туристских объектов</div><div class="value">14</div><div class="hint">9 маршрутов · 5 площадных</div></div>
+      <div class="card kpi"><div class="label">Коэффициент MC</div><div class="value">0,68</div><div class="hint">МРЧ 0,85 × МРИ 0,80</div></div>
+      <div class="card kpi"><div class="label">Следующий плановый пересчёт</div><div class="value">до 2031</div><div class="hint">не реже 1 раза в 5 лет (п. 5 ПП 1811)</div></div>
+    </div>
+
+    <div class="grid grid-main" style="margin-top:16px">
+      <div class="card">
+        <div class="topbar" style="margin-bottom:8px">
+          <h2 style="margin:0">Расчёты</h2>
+          <a class="btn primary" href="04-master-be.html">+ Новый расчёт</a>
+        </div>
+        <table>
+          <thead><tr><th>Расчёт</th><th>Период</th><th>Основание</th><th>Статус</th><th class="num">ПДРЕ</th><th></th></tr></thead>
+          <tbody>
+            <tr><td><b>Расчёт 2027</b><div class="ref">черновик от 21.12.2026</div></td><td>сезон, t = 153</td><td>изменение состояния объектов</td><td><span class="badge draft">Черновик</span></td><td class="num">—</td><td><a href="05-master-koeffitsienty.html">Продолжить →</a></td></tr>
+            <tr><td><b>Расчёт 2026</b><div class="ref">утв. 14.03.2026, исх. № 312</div></td><td>сезон, t = 153</td><td>плановый</td><td><span class="badge sent">Направлен в Минприроды</span></td><td class="num">48 310</td><td><a href="06-itog.html">Открыть</a></td></tr>
+            <tr><td><b>Расчёт 2024</b><div class="ref">по проекту методики</div></td><td>год, t = 365</td><td>плановый</td><td><span class="badge muted">Архив</span></td><td class="num">61 200</td><td><a href="#">Открыть</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Требует внимания</h2>
+        <div class="note warn"><b>Опрос посетителей устарел.</b> Данные опроса старше 1 года — для расчёта 2027 будет применён Cf<sub>soc</sub> = 0,9 (Прил. 2, п. 19).</div>
+        <div class="note info"><b>Маршрут «Кедровая тропа»:</b> длина участка изменена (10,5 → 12,0 км) — нужен пересчёт БЕ.</div>
+        <div class="note danger"><b>Нет данных мониторинга водных объектов</b> для фактора eco7 (оз. Светлое).</div>
+        <h3 style="margin-top:14px">Последние действия</h3>
+        <ul class="timeline">
+          <li>Петров И. загрузил «Акт обследования эрозии 2026»<span>сегодня, 18:40</span></li>
+          <li>Иванова А. изменила участки маршрута «Кедровая тропа»<span>вчера, 11:05</span></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

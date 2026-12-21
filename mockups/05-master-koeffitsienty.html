@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор ПДРЕ — Мастер расчёта: поправочные коэффициенты</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ПД</div>Калькулятор ПДРЕ</div>
+    <p class="brand-sub">ФГБУ «НП „Таёжный“»</p>
+    <nav class="nav">
+      <a href="01-dashboard.html">Главная</a>
+      <a href="02-reestr-obektov.html">Реестр объектов</a>
+      <a class="active" href="04-master-be.html">Расчёты ПДРЕ</a>
+      <a href="#">Первичные данные</a>
+      <a href="#">Документы</a>
+      <div class="section">Администрирование</div>
+      <a href="07-spravochniki.html">Справочники и методика</a>
+      <a href="#">Пользователи</a>
+    </nav>
+    <div class="user"><b>Иванова А. С.</b>Исполнитель · отдел экотуризма</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="crumbs"><a href="01-dashboard.html">Расчёты</a> / Расчёт 2027 <span class="badge draft">Черновик</span></div>
+      <div class="actions"><a class="btn" href="04-master-be.html">← Назад</a><a class="btn primary" href="06-itog.html">Далее: MC →</a></div>
+    </div>
+    <h1>Поправочные коэффициенты</h1>
+    <p class="lead">Приложение 2 к Приказу Минприроды № 688. Лимитирующие факторы выбирает учреждение (п. 12); невыбранный фактор = 1.</p>
+
+    <div class="stepper">
+      <div class="step done"><b>1. Параметры</b>период, объекты</div>
+      <div class="step done"><b>2. Базовая ёмкость</b>БЕ по объектам</div>
+      <div class="step current"><b>3. Поправочные Cf</b>ограничивающие факторы</div>
+      <div class="step"><b>4. Управленческая MC</b>штат, инфраструктура</div>
+      <div class="step"><b>5. Итог</b>ПДРЕ, согласование</div>
+    </div>
+
+    <div class="grid grid-main">
+      <div class="card">
+        <div class="topbar" style="margin-bottom:6px">
+          <h2 style="margin:0">Экологические факторы · объект <select class="area-select"><option>М-01 Кедровая тропа</option><option>М-02 К водопаду Шумному</option></select></h2>
+          <a class="btn ghost" href="#">Скопировать на все объекты</a>
+        </div>
+        <div class="factor" style="font-size:12px;color:var(--muted);border-bottom:1px solid var(--line)">
+          <div></div><div>Фактор</div><div>Lm</div><div>Tm</div><div style="text-align:right">Cf</div><div>Документы</div>
+        </div>
+        <div class="factor"><div class="check"></div><div class="name"><b>eco1 Пожароопасность</b><span>сут. закрытия при высоком классе пожарной опасности, ср. за 3 года · п. 4</span></div><div><input class="input" value="12"></div><div><input class="input" value="153"></div><div class="val">0,9216</div><div class="attach">📎 Приказы о закрытии (3)</div></div>
+        <div class="factor"><div class="check"></div><div class="name"><b>eco2 Погодные условия</b><span>сут. ограничений из-за погоды и ОПЯ · п. 5</span></div><div><input class="input" value="8"></div><div><input class="input" value="153"></div><div class="val">0,9477</div><div class="attach">📎 Журнал (1)</div></div>
+        <div class="factor"><div class="check off"></div><div class="name"><b>eco3 Затопление, подтопление</b><span>не выбран — фактор не характерен для объекта</span></div><div>—</div><div>—</div><div class="val">1,0000</div><div></div></div>
+        <div class="factor"><div class="check"></div><div class="name"><b>eco4 Эрозия</b><span>м участков с эрозией / общая длина маршрута · п. 7 (линейная часть)</span></div><div><input class="input" value="600"></div><div><input class="input" value="12000"></div><div class="val">0,9500</div><div class="attach">📎 Акт обследования 2026</div></div>
+        <div class="factor"><div class="check off"></div><div class="name"><b>eco5 Почвенный и растительный покров</b><span>только для площадных объектов</span></div><div>—</div><div>—</div><div class="val">1,0000</div><div></div></div>
+        <div class="factor"><div class="check off"></div><div class="name"><b>eco6 Ландшафты</b><span>нет данных экомониторинга → можно применить 0,8 (п. 12)</span></div><div>—</div><div>—</div><div class="val">1,0000</div><div></div></div>
+        <div class="factor"><div class="check off"></div><div class="name"><b>eco7 Водные объекты</b><span>маршрут не проходит у поверхностных водных объектов</span></div><div>—</div><div>—</div><div class="val">1,0000</div><div></div></div>
+        <div class="factor"><div class="check off"></div><div class="name"><b>eco8 Животный и растительный мир</b><span>п. 11</span></div><div>—</div><div>—</div><div class="val">1,0000</div><div></div></div>
+        <div class="formula">Cf<sub>eco</sub> = 0,9216 × 0,9477 × 0,9500 = <span class="res">0,8297</span></div>
+
+        <h2 style="margin-top:18px">Факторы уровня ООПТ (применяются ко всем объектам)</h2>
+        <table>
+          <thead><tr><th>Коэффициент</th><th>Исходные данные</th><th>Режим</th><th class="num">Значение</th></tr></thead>
+          <tbody>
+            <tr><td><b>Cf<sub>soc</sub></b> социальный · п. 13–19</td><td>Опрос 06–09.2026: 1 500 из 14 200 посетителей (10,6 % ✓); неудовлетв. 90 / 150 / 60 / 120</td><td><span class="badge approved">расчёт</span></td><td class="num">0,7472</td></tr>
+            <tr><td><b>Cf<sub>socec</sub></b> социально-экономический · п. 20</td><td>Разрешений 2026: 52 000; среднее 2023–2025: 48 000</td><td><span class="badge warn">&gt; 1</span></td><td class="num">1,0833</td></tr>
+            <tr><td><b>Cf<sub>soccult</sub></b> социокультурный · п. 22–27</td><td>Населённых пунктов в границах и в 3 км нет</td><td><span class="badge muted">= 1 (п. 27)</span></td><td class="num">1,0000</td></tr>
+          </tbody>
+        </table>
+        <div class="note warn"><b>Cf<sub>socec</sub> больше 1</b> и увеличивает ёмкость. Методика это не ограничивает; укажите комментарий для утверждающего.<br><input class="input" style="margin-top:6px" value="Рост числа разрешений связан с открытием визит-центра в 2026 г."></div>
+      </div>
+
+      <div class="card">
+        <h2>Итог по объекту М-01</h2>
+        <div class="formula">ΠCf = Cf<sub>eco</sub> × Cf<sub>soc</sub> × Cf<sub>socec</sub> × Cf<sub>soccult</sub><br>= 0,8297 × 0,7472 × 1,0833 × 1<br>= <span class="res">0,6716</span></div>
+        <div class="formula">PCC = ⌊BCC × ΠCf⌋ = ⌊44 064 × 0,6716⌋ = <span class="res">29 593</span></div>
+        <div class="ref">ПП 1811, п. 10</div>
+        <h3 style="margin-top:16px">Правила по умолчанию</h3>
+        <ul class="ref" style="padding-left:18px">
+          <li>ООПТ моложе 3 лет — eco-факторы 0,9; старше 3 лет без данных — 0,8</li>
+          <li>Нет опросов — Cf<sub>soc</sub> = 0,9; ≤ 1 000 посетителей или ООПТ моложе года — 1</li>
+          <li>100 % проб воды с превышением — eco7 = 0,1</li>
+          <li>Нет населённых пунктов в 3 км — Cf<sub>soccult</sub> = 1</li>
+        </ul>
+        <div class="note info">При выборе значения «по умолчанию» обязательно короткое обоснование — оно попадёт в отчёт.</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

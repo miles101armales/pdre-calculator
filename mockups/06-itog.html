@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор ПДРЕ — Итог расчёта и согласование</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ПД</div>Калькулятор ПДРЕ</div>
+    <p class="brand-sub">ФГБУ «НП „Таёжный“»</p>
+    <nav class="nav">
+      <a href="01-dashboard.html">Главная</a>
+      <a href="02-reestr-obektov.html">Реестр объектов</a>
+      <a class="active" href="04-master-be.html">Расчёты ПДРЕ</a>
+      <a href="#">Первичные данные</a>
+      <a href="#">Документы</a>
+      <div class="section">Администрирование</div>
+      <a href="07-spravochniki.html">Справочники и методика</a>
+      <a href="#">Пользователи</a>
+    </nav>
+    <div class="user"><b>Иванова А. С.</b>Исполнитель · отдел экотуризма</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="crumbs"><a href="01-dashboard.html">Расчёты</a> / Расчёт 2027 <span class="badge review">На проверке</span></div>
+      <div class="actions"><a class="btn" href="#">Экспорт XLSX</a><a class="btn" href="#">Отчёт PDF</a><a class="btn primary" href="#">Утвердить</a></div>
+    </div>
+    <h1>Итог: ПДРЕ НП «Таёжный», сезон 2027</h1>
+    <p class="lead">t = 153 дня · методика ПП 1811 + Приказ 688 (ред. 08.12.2025) · движок pdre_engine 1.0.0</p>
+
+    <div class="stepper">
+      <div class="step done"><b>1. Параметры</b>период, объекты</div>
+      <div class="step done"><b>2. Базовая ёмкость</b>БЕ по объектам</div>
+      <div class="step done"><b>3. Поправочные Cf</b>ограничивающие факторы</div>
+      <div class="step done"><b>4. Управленческая MC</b>штат, инфраструктура</div>
+      <div class="step current"><b>5. Итог</b>ПДРЕ, согласование</div>
+    </div>
+
+    <div class="cascade">
+      <div class="box"><div class="ref">Базовая ёмкость, Σ BCC</div><div class="v">145 830</div></div>
+      <div class="op">× ΠCf →</div>
+      <div class="box"><div class="ref">Потенциальная, Σ PCC</div><div class="v">108 121</div></div>
+      <div class="op">× MC 0,68 →</div>
+      <div class="box final"><div class="ref" style="color:#cfe6d6">ПДРЕ ООПТ, Σ RCC (п. 7)</div><div class="v">73 520</div><div style="font-size:12px">чел./сезон · ≈ 480 чел./сут.</div></div>
+    </div>
+
+    <div class="grid grid-main" style="margin-top:16px">
+      <div class="card">
+        <h2>По объектам</h2>
+        <table>
+          <thead><tr><th>Объект</th><th class="num">BCC</th><th class="num">Cf<sub>eco</sub></th><th class="num">ΠCf</th><th class="num">PCC</th><th class="num">RCC</th><th class="num">к 2026</th></tr></thead>
+          <tbody>
+            <tr><td>М-01 Кедровая тропа</td><td class="num">44 064</td><td class="num">0,8297</td><td class="num">0,6716</td><td class="num">29 593</td><td class="num"><b>20 123</b></td><td class="num">+14 %</td></tr>
+            <tr><td>М-02 К водопаду Шумному</td><td class="num">11 016</td><td class="num">0,8800</td><td class="num">0,7123</td><td class="num">7 846</td><td class="num"><b>5 335</b></td><td class="num">−3 %</td></tr>
+            <tr><td>М-03 Хребтовый поход</td><td class="num">6 120</td><td class="num">0,8000 <span class="badge warn">по умолч.</span></td><td class="num">0,6476</td><td class="num">3 963</td><td class="num"><b>2 694</b></td><td class="num">0 %</td></tr>
+            <tr><td>П-01 Визит-центр</td><td class="num">69 942</td><td class="num">1,0000</td><td class="num">0,8095</td><td class="num">56 614</td><td class="num"><b>38 497</b></td><td class="num">новый</td></tr>
+            <tr><td>П-02 Стоянка «Озеро Светлое»</td><td class="num">14 688</td><td class="num">0,8500</td><td class="num">0,6880</td><td class="num">10 105</td><td class="num"><b>6 871</b></td><td class="num">−8 %</td></tr>
+            <tr><td>П-03 Смотровая «Медвежий лоб»</td><td class="num">0</td><td class="num">—</td><td class="num">—</td><td class="num">0</td><td class="num"><b>0</b></td><td class="num">Iz = 0</td></tr>
+            <tr class="total"><td>Итого ООПТ</td><td class="num">145 830</td><td></td><td></td><td class="num">108 121</td><td class="num">73 520</td><td class="num">+52 %</td></tr>
+          </tbody>
+        </table>
+        <div class="note info">Нажмите на значение, чтобы раскрыть формулу, подставленные данные, пункт НПА и приложенные документы. Все ёмкости округлены вниз до целого.</div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Управленческая ёмкость MC</h2>
+          <div class="formula">МРЧ = 85 / 100 = 0,85<br>МРИ = 40 / (40 + 10) = 0,80<br>MC = 0,85 × 0,80 = <span class="res">0,68</span></div>
+          <div class="ref">Прил. 1 к Приказу 688, пп. 2–7 · штатное расписание на 31.12.2026, план рекреационной деятельности 2027–2029</div>
+        </div>
+        <div class="card">
+          <h2>Согласование</h2>
+          <ul class="timeline">
+            <li>Создан черновик — Иванова А. С.<span>21.12.2026, 10:12</span></li>
+            <li>Отправлен на проверку — Иванова А. С.<span>21.12.2026, 18:55</span></li>
+            <li>Ожидает утверждения — зам. директора по экотуризму Сидоров П. В.<span>после утверждения расчёт станет неизменяемым</span></li>
+          </ul>
+          <div class="field" style="margin-top:10px"><label>Комментарий утверждающего</label><input class="input" placeholder="Например: согласовано, направить в Минприроды"></div>
+          <div class="actions"><a class="btn" href="#">Вернуть на доработку</a><a class="btn primary" href="#">Утвердить</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

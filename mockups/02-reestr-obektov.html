@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор ПДРЕ — Реестр туристских объектов</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">ПД</div>Калькулятор ПДРЕ</div>
+    <p class="brand-sub">ФГБУ «НП „Таёжный“»</p>
+    <nav class="nav">
+      <a href="01-dashboard.html">Главная</a>
+      <a class="active" href="02-reestr-obektov.html">Реестр объектов</a>
+      <a href="04-master-be.html">Расчёты ПДРЕ</a>
+      <a href="#">Первичные данные</a>
+      <a href="#">Документы</a>
+      <div class="section">Администрирование</div>
+      <a href="07-spravochniki.html">Справочники и методика</a>
+      <a href="#">Пользователи</a>
+    </nav>
+    <div class="user"><b>Иванова А. С.</b>Исполнитель · отдел экотуризма</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="crumbs">Реестр объектов</div>
+      <select class="area-select"><option>Национальный парк «Таёжный»</option></select>
+    </div>
+    <div class="topbar">
+      <div>
+        <h1>Туристские объекты</h1>
+        <p class="lead" style="margin:0">Маршруты (линейные объекты) и площадные объекты, для которых рассчитывается ПДРЕ.</p>
+      </div>
+      <div class="actions"><a class="btn" href="#">Импорт GPX / GeoJSON</a><a class="btn primary" href="03-kartochka-marshruta.html">+ Добавить объект</a></div>
+    </div>
+
+    <div class="grid grid-main">
+      <div class="card">
+        <div class="row" style="margin-bottom:12px">
+          <input class="input" placeholder="Поиск по названию или коду">
+          <select class="input" style="width:180px"><option>Все типы</option><option>Маршруты</option><option>Площадные</option></select>
+          <select class="input" style="width:220px"><option>Все функциональные зоны</option></select>
+        </div>
+        <table>
+          <thead><tr><th>Код</th><th>Название</th><th>Тип / формула БЕ</th><th>Зона (Iz)</th><th class="num">Параметры</th><th>Статус</th></tr></thead>
+          <tbody>
+            <tr><td>М-01</td><td><a href="03-kartochka-marshruta.html"><b>Кедровая тропа</b></a></td><td>Маршрут, однодневный · <span class="badge muted">qp1</span></td><td>Рекреационная (1)</td><td class="num">12,0 км · 1 участок</td><td><span class="badge warn">Изменён</span></td></tr>
+            <tr><td>М-02</td><td><b>К водопаду Шумному</b></td><td>Маршрут, фикс. время входа · <span class="badge muted">qp2</span></td><td>Особо охраняемая (2)</td><td class="num">8,4 км · 1 участок</td><td><span class="badge approved">Активен</span></td></tr>
+            <tr><td>М-03</td><td><b>Хребтовый поход (4 дня)</b></td><td>Автономный многодневный · <span class="badge muted">qp3</span></td><td>Особо охраняемая (2)</td><td class="num">58,0 км · 4 участка</td><td><span class="badge approved">Активен</span></td></tr>
+            <tr><td>П-01</td><td><b>Визит-центр «Кордон Берёзовый»</b></td><td>Площадной · <span class="badge muted">qs</span></td><td>Рекреационная (1)</td><td class="num">600 м² · An 7</td><td><span class="badge approved">Активен</span></td></tr>
+            <tr><td>П-02</td><td><b>Стоянка «Озеро Светлое»</b></td><td>Площадной · <span class="badge muted">qs</span></td><td>Рекреационная (1)</td><td class="num">4 800 м² · An 100</td><td><span class="badge approved">Активен</span></td></tr>
+            <tr><td>П-03</td><td><b>Смотровая «Медвежий лоб»</b></td><td>Площадной · <span class="badge muted">qs</span></td><td>Заповедная (0)</td><td class="num">350 м²</td><td><span class="badge danger">Туризм запрещён: Iz = 0</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h2>Карта объектов</h2>
+        <div class="map">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="none">
+            <path d="M20 200 C 80 150, 120 170, 170 120 S 260 60, 330 40" stroke="#2f8a63" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <path d="M200 210 C 230 170, 260 160, 300 150" stroke="#b7791f" stroke-width="4" fill="none" stroke-dasharray="7 5"/>
+            <circle cx="90" cy="70" r="9" fill="#1f5c45"/><circle cx="300" cy="150" r="9" fill="#1f5c45"/>
+            <rect x="320" y="170" width="60" height="45" fill="rgba(180,60,60,.2)" stroke="#b43c3c"/>
+          </svg>
+        </div>
+        <div class="legend"><span><i class="dot" style="background:#2f8a63"></i>маршрут</span><span><i class="dot" style="background:#b7791f"></i>изменён</span><span><i class="dot" style="background:#1f5c45"></i>площадной</span><span><i class="dot" style="background:#b43c3c"></i>заповедная зона</span></div>
+        <div class="note info" style="margin-top:14px">Карта — только просмотр. Длины участков можно взять из трека или ввести вручную.</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
