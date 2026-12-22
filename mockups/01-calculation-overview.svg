@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-label="01 Расчёт: параметры и состав объектов">
+<title>01 Расчёт: параметры и состав объектов</title>
+<rect x="0" y="0" width="1280" height="860" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="808" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
+<rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Расчёты ПДРЕ / НП «Демонстрационный» / Черновик № 7</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Расчёт ПДРЕ — 2026, сезон «лето–осень»</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Статус: черновик · методика ПП № 1811 + приказ Минприроды № 688 (с 21.02.2026)</text>
+<rect x="230" y="148" width="118.2" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
+<text x="289.1" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">● 1 Параметры</text>
+<rect x="358.2" y="148" width="103.4" height="20" rx="10" fill="#ffebe9" stroke="#ffebe9" stroke-width="1"/>
+<text x="409.9" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="bold" text-anchor="middle">! 2 Объекты</text>
+<rect x="471.6" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="560.3000000000001" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 3 Коэффициенты ООПТ</text>
+<rect x="659.0" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="747.7" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 4 Экология объектов</text>
+<rect x="846.4" y="148" width="66.4" height="20" rx="10" fill="#eaeef2" stroke="#eaeef2" stroke-width="1"/>
+<text x="879.6" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="middle">5 Итог</text>
+<rect x="230" y="190" width="1030" height="250" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="218" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start">Параметры расчёта</text>
+<text x="250" y="246" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">ООПТ</text>
+<rect x="250" y="252" width="330" height="30" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">Национальный парк «Демонстрационный»</text>
+<text x="250" y="298" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Категория: национальный парк · создан 14.05.2012 (14 лет)</text>
+<text x="610" y="246" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Год расчёта</text>
+<rect x="610" y="252" width="120" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="618" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">2026</text>
+<text x="610" y="298" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Задаёт «предыдущий год» и «3 года»</text>
+<text x="610" y="313" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">для исходных данных</text>
+<text x="760" y="246" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Период (единица времени)</text>
+<rect x="760" y="252" width="250" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="768" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">01.06.2026 — 30.09.2026</text>
+<text x="1040" y="246" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">t, дней</text>
+<rect x="1040" y="252" width="110" height="30" rx="4" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+<text x="1048" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">122</text>
+<text x="1142" y="272" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">дн.</text>
+<text x="1040" y="298" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">вычислено из дат</text>
+<text x="250" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Сезон периода (для I_s)</text>
+<rect x="250" y="346" width="330" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Лето–осень</text>
+<text x="250" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">I_s (табл. 5 приказа № 688) берётся по сезону.</text>
+<text x="250" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Несколько сезонов — только если I_s объектов</text>
+<text x="250" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">в них одинаков (Р-12).</text>
+<text x="610" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Охват</text>
+<rect x="610" y="346" width="400" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="618" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ в целом (все действующие объекты)</text>
+<text x="610" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">п. 3, 5 ПП № 1811: расчёт для ООПТ</text>
+<text x="610" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">либо её отдельных частей</text>
+<rect x="230" y="460" width="1030" height="330" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start">Туристские объекты в расчёте (6)</text>
+<rect x="1100" y="470" width="140" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1170.0" y="491" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">+ Объект</text>
+<rect x="250" y="506" width="990" height="196" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="506" width="990" height="28" fill="#eaeef2"/>
+<text x="258" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">ID</text>
+<text x="308" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Объект</text>
+<text x="518" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Характеристики</text>
+<text x="738" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Формула (выбрана по ответам)</text>
+<text x="968" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Статус</text>
+<text x="1088" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Промежуточно</text>
+<line x1="250" y1="534" x2="1240" y2="534" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-1</text>
+<text x="308" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Экотропа «Озёрная»</text>
+<text x="518" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">линейный, 1 день</text>
+<text x="738" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp1 · п. 14</text>
+<text x="968" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">рассчитан</text>
+<text x="1088" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC 43 920</text>
+<line x1="250" y1="562" x2="1240" y2="562" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-2</text>
+<text x="308" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Маршрут «К водопаду»</text>
+<text x="518" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">линейный, вход 09–18</text>
+<text x="738" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp2 · п. 15–16</text>
+<text x="968" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">рассчитан</text>
+<text x="1088" y="580" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC 16 104</text>
+<line x1="250" y1="590" x2="1240" y2="590" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-3</text>
+<text x="308" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Маршрут «Хребтовый»</text>
+<text x="518" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">автономный, 3 дня</text>
+<text x="738" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp3 · п. 17</text>
+<text x="968" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">рассчитан</text>
+<text x="1088" y="608" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC 7 808</text>
+<line x1="250" y1="618" x2="1240" y2="618" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-4</text>
+<text x="308" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Визит-центр</text>
+<text x="518" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">площадной</text>
+<text x="738" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qs · п. 12–13</text>
+<text x="968" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">рассчитан</text>
+<text x="1088" y="636" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC 36 600</text>
+<line x1="250" y1="646" x2="1240" y2="646" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-5</text>
+<text x="308" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Поляна у кордона</text>
+<text x="518" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">площадной</text>
+<text x="738" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qs · п. 12–13</text>
+<text x="968" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">рассчитан</text>
+<text x="1088" y="664" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC 9 760</text>
+<rect x="251" y="674" width="988" height="28" fill="#ffebe9"/>
+<line x1="250" y1="674" x2="1240" y2="674" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-6</text>
+<text x="308" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Тропа к гнездовьям</text>
+<text x="518" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">площадной, заповедная зона</text>
+<text x="738" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">—</text>
+<text x="968" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">невозможен</text>
+<text x="1088" y="692" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">I_z = 0</text>
+<rect x="250" y="712" width="990" height="70" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="250" y="712" width="5" height="70" fill="#cf222e"/>
+<text x="266" y="733" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">О-6: расчёт невозможен — туризм на участке с исключённым вмешательством не предусмотрен</text>
+<text x="266" y="752" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Заповедная зона НП: I_z = 0 (табл. 4 приказа № 688) → A_u = 0, формула п. 12 ПП № 1811 не определена.</text>
+<text x="266" y="769" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Исправить зону объекта или исключить его из расчёта с указанием причины. Пока объект не исправлен или не исключён, фиксация недоступна.</text>
+<rect x="250" y="805" width="240" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="370.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Исключить О-6 с причиной…</text>
+<rect x="1050" y="805" width="190" height="32" rx="6" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<text x="1145.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">Далее: коэффициенты</text>
+<text x="230" y="846" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md). Навигация по разделам свободная; статус раздела виден в шапке.</text>
+</svg>

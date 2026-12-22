@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="940" viewBox="0 0 1280 940" role="img" aria-label="06 Итог расчёта и трасса вычислений">
+<title>06 Итог расчёта и трасса вычислений</title>
+<rect x="0" y="0" width="1280" height="940" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="888" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
+<rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Расчёты ПДРЕ / Черновик № 7 / Итог</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Итог: ПДРЕ ООПТ = 33 640 чел. за период 01.06–30.09.2026</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Единица времени — сезон «лето–осень», t = 122 дня · RCC_ООПТ = Σ RCC_q (п. 7 ПП № 1811)</text>
+<rect x="230" y="148" width="118.2" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="289.1" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 1 Параметры</text>
+<rect x="358.2" y="148" width="103.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="409.9" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 2 Объекты</text>
+<rect x="471.6" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="560.3000000000001" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 3 Коэффициенты ООПТ</text>
+<rect x="659.0" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="747.7" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 4 Экология объектов</text>
+<rect x="846.4" y="148" width="81.2" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
+<text x="887.0" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">● 5 Итог</text>
+<rect x="230" y="190" width="1030" height="300" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="206" width="870" height="256" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="206" width="870" height="32" fill="#eaeef2"/>
+<text x="258" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Объект</text>
+<text x="488" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Формула</text>
+<text x="568" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">BCC</text>
+<text x="658" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Cf_eco</text>
+<text x="748" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Π Cf</text>
+<text x="838" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">PCC</text>
+<text x="938" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">MC</text>
+<text x="1008" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">RCC (ПДРЕ)</text>
+<line x1="250" y1="238" x2="1120" y2="238" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-1 Экотропа «Озёрная»</text>
+<text x="488" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp1</text>
+<text x="568" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">43 920</text>
+<text x="658" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,6275</text>
+<text x="748" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,3529</text>
+<text x="838" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">15 500</text>
+<text x="938" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,68</text>
+<text x="1008" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">10 540</text>
+<line x1="250" y1="270" x2="1120" y2="270" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-2 Маршрут «К водопаду»</text>
+<text x="488" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp2</text>
+<text x="568" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">16 104</text>
+<text x="658" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8366</text>
+<text x="748" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,4706</text>
+<text x="838" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">7 578</text>
+<text x="938" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,68</text>
+<text x="1008" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">5 153</text>
+<line x1="250" y1="302" x2="1120" y2="302" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-3 Маршрут «Хребтовый»</text>
+<text x="488" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qp3</text>
+<text x="568" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">7 808</text>
+<text x="658" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8366</text>
+<text x="748" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,4706</text>
+<text x="838" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">3 674</text>
+<text x="938" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,68</text>
+<text x="1008" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">2 498</text>
+<line x1="250" y1="334" x2="1120" y2="334" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-4 Визит-центр</text>
+<text x="488" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qs</text>
+<text x="568" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">36 600</text>
+<text x="658" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8807</text>
+<text x="748" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,4953</text>
+<text x="838" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">18 129</text>
+<text x="938" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,68</text>
+<text x="1008" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">12 327</text>
+<line x1="250" y1="366" x2="1120" y2="366" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-5 Поляна у кордона</text>
+<text x="488" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">qs</text>
+<text x="568" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">9 760</text>
+<text x="658" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8366</text>
+<text x="748" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,4706</text>
+<text x="838" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">4 592</text>
+<text x="938" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,68</text>
+<text x="1008" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">3 122</text>
+<rect x="251" y="398" width="868" height="32" fill="#eaeef2"/>
+<line x1="250" y1="398" x2="1120" y2="398" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-6 Тропа к гнездовьям</text>
+<text x="488" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">—</text>
+<text x="568" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">исключён: заповедная зона, туризм не предусмотрен (I_z = 0)</text>
+<text x="658" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="748" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="838" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="938" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="1008" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<rect x="251" y="430" width="868" height="32" fill="#dafbe1"/>
+<line x1="250" y1="430" x2="1120" y2="430" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">ООПТ в целом</text>
+<text x="488" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="568" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="658" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="748" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="838" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="938" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start"></text>
+<text x="1008" y="448" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">33 640</text>
+<text x="250" y="480" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Общие для всех: Cf_soc 0,6538 · Cf_socec 1,0781 · Cf_soccult 0,7980 · MC 0,68. Округление BCC, PCC, RCC — вниз (Р-01).</text>
+<rect x="230" y="510" width="640" height="360" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="538" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">▼ Трасса: О-2 Маршрут «К водопаду»</text>
+<rect x="250" y="552" width="600" height="240" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="552" width="600" height="30" fill="#eaeef2"/>
+<text x="258" y="570" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Шаг</text>
+<text x="373" y="570" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Подстановка</text>
+<text x="748" y="570" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Основание</text>
+<line x1="250" y1="582" x2="850" y2="582" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Выбор формулы</text>
+<text x="373" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">фиксированное время доступа → qp2</text>
+<text x="748" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">ПП 1811 п. 15</text>
+<line x1="250" y1="612" x2="850" y2="612" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">g_1</text>
+<text x="373" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">1 + ⌊2 × (9 − 4) / 1⌋ = 1 + ⌊10⌋ = 11</text>
+<text x="748" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">п. 16</text>
+<line x1="250" y1="642" x2="850" y2="642" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">BCC</text>
+<text x="373" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">11 × 12 × 122 / 1 = 16 104</text>
+<text x="748" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">п. 15</text>
+<line x1="250" y1="672" x2="850" y2="672" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Cf_eco</text>
+<text x="373" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9262 × 0,9508 × 0,95 × 1 = 0,8366</text>
+<text x="748" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">прил. 2 п. 2</text>
+<line x1="250" y1="702" x2="850" y2="702" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Π Cf</text>
+<text x="373" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8366 × 0,6538 × 1,0781 × 0,7980 = 0,4706</text>
+<text x="748" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">ПП п. 10</text>
+<line x1="250" y1="732" x2="850" y2="732" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">PCC</text>
+<text x="373" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">16 104 × 0,470571 = 7 578,08 → 7 578</text>
+<text x="748" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">п. 10, Р-01</text>
+<line x1="250" y1="762" x2="850" y2="762" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">RCC</text>
+<text x="373" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">7 578 × 0,68 = 5 153,04 → 5 153</text>
+<text x="748" y="780" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">п. 8, Р-01</text>
+<text x="250" y="810" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Источники: паспорт маршрута № 4 от 12.03.2025; акт обследования № 12</text>
+<text x="250" y="828" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">от 15.10.2025; см. также коэффициенты ООПТ.</text>
+<rect x="890" y="510" width="370" height="360" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="910" y="538" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Принятые толкования</text>
+<text x="910" y="564" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Р-01  округление вниз до целого (В-01)</text>
+<text x="910" y="584" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Р-06  Cf_eco — по объекту, остальные —</text>
+<text x="910" y="604" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">         по ООПТ (В-02)</text>
+<text x="910" y="624" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Р-07  отсутствующая часть eco4 = 1 (В-03)</text>
+<text x="910" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Р-04  объект с I_z = 0 исключён (В-04)</text>
+<text x="910" y="680" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Будут напечатаны в отчёте.</text>
+<text x="910" y="720" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Проверка перед фиксацией</text>
+<text x="910" y="746" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">✓ все объекты рассчитаны или исключены</text>
+<text x="910" y="766" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">✓ источники данных указаны</text>
+<text x="910" y="786" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">✓ методика: ПП 1811 + приказ 688</text>
+<text x="910" y="806" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">   ядро pdre-core 1.0.0</text>
+<rect x="910" y="824" width="200" height="32" rx="6" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<text x="1010.0" y="845" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">Зафиксировать расчёт</text>
+<rect x="1120" y="824" width="120" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1180.0" y="845" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Печать</text>
+<text x="230" y="894" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9a6700" font-weight="bold" text-anchor="start">После фиксации расчёт не редактируется. Изменения — только в новом расчёте (копия этого).</text>
+<text x="230" y="926" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+</svg>

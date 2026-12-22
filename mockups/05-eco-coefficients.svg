@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="950" viewBox="0 0 1280 950" role="img" aria-label="05 Экологические коэффициенты по объектам">
+<title>05 Экологические коэффициенты по объектам</title>
+<rect x="0" y="0" width="1280" height="950" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="898" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
+<rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Расчёты ПДРЕ / Черновик № 7 / Экология объектов</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Экологические коэффициенты Cf_eco</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Прил. 2 к приказу № 688, п. 2–12 · Cf_eco = произведение факторов перечня</text>
+<rect x="230" y="148" width="118.2" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="289.1" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 1 Параметры</text>
+<rect x="358.2" y="148" width="103.4" height="20" rx="10" fill="#ffebe9" stroke="#ffebe9" stroke-width="1"/>
+<text x="409.9" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="bold" text-anchor="middle">! 2 Объекты</text>
+<rect x="471.6" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="560.3000000000001" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 3 Коэффициенты ООПТ</text>
+<rect x="659.0" y="148" width="177.4" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
+<text x="747.7" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">● 4 Экология объектов</text>
+<rect x="846.4" y="148" width="66.4" height="20" rx="10" fill="#eaeef2" stroke="#eaeef2" stroke-width="1"/>
+<text x="879.6" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="middle">5 Итог</text>
+<rect x="230" y="190" width="1030" height="175" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Перечень факторов ООПТ (определяет учреждение, п. 12)</text>
+<text x="250" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">☑ eco1 Пожароопасность</text>
+<text x="750" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">☑ eco2 Погодные условия</text>
+<text x="250" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">☐ eco3 Затопление — нет случаев за 3 года</text>
+<text x="750" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">☑ eco4 Эрозия</text>
+<text x="250" y="298" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">☐ eco5 Покров — исключён: нет площадок с вытаптыванием</text>
+<text x="750" y="298" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">☐ eco6 Ландшафты — исключён: мониторинг не ведётся</text>
+<text x="250" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">☑ eco7 Водные объекты</text>
+<text x="750" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">☐ eco8 Флора и фауна — исключён: мониторинг не ведётся</text>
+<text x="250" y="354" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Исключение фактора требует обоснования — оно попадает в отчёт.</text>
+<rect x="230" y="380" width="1030" height="150" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="408" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Общие данные ООПТ (копируются на все объекты, можно переопределить)</text>
+<rect x="250" y="422" width="900" height="84" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="422" width="900" height="28" fill="#eaeef2"/>
+<text x="258" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Фактор</text>
+<text x="528" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2023</text>
+<text x="638" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2024</text>
+<text x="748" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2025</text>
+<text x="858" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Среднее Lm / Tm</text>
+<text x="1048" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Cf</text>
+<line x1="250" y1="450" x2="1150" y2="450" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">eco1: дни ограничения / дни сезона</text>
+<text x="528" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">8 / 120</text>
+<text x="638" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">10 / 123</text>
+<text x="748" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">9 / 123</text>
+<text x="858" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">9 / 122</text>
+<text x="1048" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9262</text>
+<line x1="250" y1="478" x2="1150" y2="478" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">eco2: дни ограничения / дни сезона</text>
+<text x="528" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">5 / 120</text>
+<text x="638" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">7 / 123</text>
+<text x="748" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">6 / 123</text>
+<text x="858" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">6 / 122</text>
+<text x="1048" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9508</text>
+<rect x="230" y="540" width="1030" height="260" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="568" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Данные по объектам</text>
+<rect x="250" y="582" width="990" height="180" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="582" width="990" height="30" fill="#eaeef2"/>
+<text x="258" y="600" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Объект</text>
+<text x="438" y="600" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">eco4: эрозия, Lm / Tm</text>
+<text x="738" y="600" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">eco7: пробы с превышением / всего</text>
+<text x="1058" y="600" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Cf_eco</text>
+<line x1="250" y1="612" x2="1240" y2="612" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-1 Экотропа</text>
+<text x="438" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">300 / 6 000 м → 0,95</text>
+<text x="738" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">2 / 8 → 0,75</text>
+<text x="1058" y="630" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">0,6275</text>
+<line x1="250" y1="642" x2="1240" y2="642" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-2 К водопаду</text>
+<text x="438" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">400 / 8 000 м → 0,95</text>
+<text x="738" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">нет водных объектов → 1</text>
+<text x="1058" y="660" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">0,8366</text>
+<line x1="250" y1="672" x2="1240" y2="672" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-3 Хребтовый</text>
+<text x="438" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">1 500 / 30 000 м → 0,95</text>
+<text x="738" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">нет водных объектов → 1</text>
+<text x="1058" y="690" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">0,8366</text>
+<line x1="250" y1="702" x2="1240" y2="702" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-4 Визит-центр</text>
+<text x="438" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0 / 350 м² → 1</text>
+<text x="738" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">нет водных объектов → 1</text>
+<text x="1058" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">0,8807</text>
+<line x1="250" y1="732" x2="1240" y2="732" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">О-5 Поляна</text>
+<text x="438" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">45 000 / 900 000 м² → 0,95</text>
+<text x="738" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">нет водных объектов → 1</text>
+<text x="1058" y="750" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">0,8366</text>
+<text x="250" y="788" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Для маршрута множитель площадной части eco4 = 1 и наоборот (Р-07). Cf_eco = eco1 × eco2 × eco4 × eco7.</text>
+<rect x="230" y="815" width="1030" height="70" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="230" y="815" width="5" height="70" fill="#0969da"/>
+<text x="246" y="836" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Нет данных по фактору?</text>
+<text x="246" y="855" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Отметьте «данных нет»: для ООПТ старше 3 лет фактор = 0,8; моложе 3 лет — все факторы перечня = 0,9 (п. 12).</text>
+<text x="246" y="872" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">100 % проб с превышением фона → eco7 = 0,1 (п. 10). Значение и пункт будут показаны в трассе.</text>
+<text x="230" y="936" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+</svg>
