@@ -110,6 +110,16 @@ th.num { white-space: normal; }
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
 .stack > * + * { margin-top: 16px; }
+details.group { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 8px; background: var(--surface); }
+details.group > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 4px 16px; align-items: center; padding: 12px 16px; cursor: pointer; list-style: none; }
+details.group > summary::-webkit-details-marker { display: none; }
+.group__name { font-weight: 650; }
+.group__name::before { content: "▸ "; color: var(--accent); }
+details.group[open] .group__name::before { content: "▾ "; }
+.group__value { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+details.group[open] > summary { border-bottom: 1px solid var(--line); }
+.group__body { padding: 8px 16px 16px; }
+.groups { margin: 16px 0; }
 hr.sep { border: 0; border-top: 1px solid var(--line); margin: 20px 0; }
 
 /* Боковая панель разделов (Task list) */
@@ -247,6 +257,8 @@ dl.summary .act { text-align: right; white-space: nowrap; }
 .answer__label { font-size: 15px; color: var(--muted); font-weight: 600; }
 .answer__value { font-size: 44px; font-weight: 700; line-height: 1.1; letter-spacing: -0.01em; }
 .answer__value small { font-size: 20px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+tr.row-off td[colspan] { white-space: normal; text-align: left; }
+.answer--partial { border-color: var(--warn-line); margin-top: 12px; }
 .answer--stale { border-style: dashed; border-color: var(--warn-line); }
 .answer--stale .answer__value { color: var(--muted); }
 .answer--stale .answer__value s { text-decoration-thickness: 2px; }
@@ -298,6 +310,8 @@ dl.facts dd { margin: 0; }
   dl.summary .act { grid-column: 2; grid-row: 1; }
 }
 @media (max-width: 640px) {
+  details.group > summary { grid-template-columns: minmax(0, 1fr) auto; }
+  details.group > summary .tag { grid-column: 1 / -1; justify-self: start; }
   body { font-size: 16px; }
   h1 { font-size: 25px; }
   h2 { font-size: 20px; }
