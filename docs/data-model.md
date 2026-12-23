@@ -69,6 +69,8 @@ erDiagram
         jsonb input_snapshot
         jsonb result
         char input_hash
+        char checked_input_hash
+        timestamptz checked_at
         int rcc_total
         bigint copied_from_id FK
         timestamptz finalized_at
@@ -170,6 +172,8 @@ CHECK согласованности типа:
 | input_snapshot | jsonb | NULL | — | Полный вход ядра на момент фиксации |
 | result | jsonb | NULL | — | Полный выход ядра: результаты, промежуточные значения, трасса, применённые Р-xx |
 | input_hash | char(64) | NULL | — | SHA-256 канонического JSON `input_snapshot` |
+| checked_input_hash | char(64) | NULL | — | SHA-256 канонического входа ядра на момент последней проверки черновика (та же функция, что для `input_hash`). Не совпадает с отпечатком текущих данных → результат «устарел», фиксация запрещена (ФТ-11; [UX-исследование](ux-research.md#9-найденные-пробелы-в-требованиях-и-минимальные-изменения), П-1) |
+| checked_at | timestamptz | NULL | — | Время последней проверки черновика |
 | rcc_total | integer | NULL | CHECK ≥ 0 | Σ RCC_q |
 | copied_from_id | bigint | NULL | FK → calculation, ON DELETE SET NULL | ФТ-17 |
 | created_by_id, finalized_by_id | integer | NOT NULL / NULL | FK → auth_user, ON DELETE PROTECT | |
@@ -240,7 +244,7 @@ stateDiagram-v2
     final --> [*] : не удаляется
 ```
 
-- **draft**: данные редактируются, паспорта объектов читаются «живыми». Каждая проверка прогоняет ядро и записывает результаты в `calculation_object` для отображения, но не в снимок.
+- **draft**: данные редактируются, паспорта объектов читаются «живыми». Каждая проверка прогоняет ядро и записывает результаты в `calculation_object` для отображения, но не в снимок; отпечаток входа сохраняется в `checked_input_hash` и `checked_at`. При показе результата и перед фиксацией сервис сравнивает его с отпечатком текущих данных (включая паспорта): при расхождении результат показывается как устаревший, фиксация недоступна.
 - **final**: в одной транзакции сервис собирает вход ядра, сохраняет его в `input_snapshot` вместе с копиями паспортов и участков, а также `result`, `input_hash`, `engine_version`, `rcc_total` и поля `calculation_object`. Затем ставит `status = 'final'`. После этого строки не меняются.
 
 ## 5. История и неизменяемость

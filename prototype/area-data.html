@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Посетители, жители, кадры — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><div class="shell"><nav class="rail" aria-label="Разделы расчёта"><details open><summary>Разделы расчёта · готово 4 из 8</summary><div class="rail__calc"><strong><a href="calculation.html">Расчёт № 7</a></strong>НП «Демонстрационный» · 01.06–30.09.2026<br>Черновик: 4 из 5 разделов данных готовы</div><div class="rail__group">А. Период и состав</div><ol><li><a href="new-calculation.html">Параметры расчётного периода<span class="tag tag--done">Готово</span></a></li><li><a href="calculation.html#objects">Туристские объекты<span class="tag tag--error">Есть ошибки</span></a></li></ol><div class="rail__group">Б. Общие данные ООПТ — один раз для всех объектов</div><ol><li><a href="eco-factors.html#area">Экологические факторы ООПТ<span class="tag tag--done">Готово</span></a></li><li><a href="area-data.html" aria-current="page">Посетители, жители, кадры<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">В. Данные объектов</div><ol><li><a href="eco-factors.html#objects">Экологические ограничения объектов<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Г. Проверка и результат</div><ol><li><a href="check.html">Проверка исходных данных<span class="tag tag--todo">Можно начать</span></a></li><li><span>Результат и объяснение<span class="tag tag--muted">Недоступно</span></span></li><li><span>Фиксация и документ<span class="tag tag--muted">Недоступно</span></span></li></ol></details></nav><main class="main" id="main"><nav class="crumbs" aria-label="Навигационная цепочка"><a href="index.html">Расчёты</a> / <a href="calculation.html">Расчёт № 7</a> / Посетители, жители, кадры</nav>
+<div class="page-head"><div><span class="section-label">Общие данные ООПТ</span><h1>Посетители, жители, кадры</h1>
+<p class="lead">Вводятся один раз и применяются ко всем объектам расчёта. Статистика — за 2025 год, разрешения — за 2023–2025 годы.</p></div></div>
+<div class="card">
+<h2>Опрос посетителей</h2>
+<div class="grid-2"><div class="field"><label for="vis">Посетителей в 2025 году</label><div class="hint" id="vis-hint">По журналу учёта посещений</div><div class="input-row"><input type="text" id="vis" name="vis" value="11 500" class="w-6" aria-describedby="vis-hint"><span class="unit">чел.</span></div></div>
+<fieldset><legend>Проводился ли опрос посетителей?</legend><div class="radio"><input type="radio" id="survey-0" name="survey" checked><div><label for="survey-0">Да</label></div></div><div class="radio"><input type="radio" id="survey-1" name="survey"><div><label for="survey-1">Нет</label><div class="hint">Тогда социальный коэффициент целиком равен 0,9 (п. 19)</div></div></div></fieldset></div>
+<div class="grid-2"><div class="field"><label for="sdate">Дата окончания опроса</label><div class="hint" id="sdate-hint">Не ранее 1 года до года расчёта</div><div class="input-row"><input type="text" id="sdate" name="sdate" value="30.09.2025" class="w-6" aria-describedby="sdate-hint"></div></div>
+<div class="field"><label for="sn">Опрошено</label><div class="input-row"><input type="text" id="sn" name="sn" value="1 200" class="w-6"><span class="unit">чел.</span></div><div class="ok-msg">Выборка достаточна: при числе посетителей больше 10 000 нужно опросить не менее 1 000 человек (п. 19)</div></div></div>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Вопрос опроса"><table class=""><thead><tr><th scope="col">Вопрос опроса</th><th scope="col">Ответили «недоволен», чел.</th><th scope="col" class=num>Коэффициент</th></tr></thead><tbody><tr><th scope="row">Удовлетворённость посещением</th><td><input type="text" value="96" aria-label="Удовлетворённость посещением: недовольных, чел." class="w-4"></td><td class="num">0,92</td></tr><tr><th scope="row">Услуги и инфраструктура</th><td><input type="text" value="180" aria-label="Услуги и инфраструктура: недовольных, чел." class="w-4"></td><td class="num">0,85</td></tr><tr><th scope="row">Действия администрации</th><td><input type="text" value="60" aria-label="Действия администрации: недовольных, чел." class="w-4"></td><td class="num">0,95</td></tr><tr><th scope="row">Плотность посетителей</th><td><input type="text" value="144" aria-label="Плотность посетителей: недовольных, чел." class="w-4"></td><td class="num">0,88</td></tr></tbody></table></div>
+<div class="computed"><div class="computed__label">Социальный коэффициент</div><div class="computed__value">0,653752</div><div class="computed__note">Произведение четырёх коэффициентов опроса. Коэффициенты не округляются.</div><details class="explain"><summary>Формула и пункты</summary><div class="formula">Cf_soc = (1 − 96/1200) × (1 − 180/1200) × (1 − 60/1200) × (1 − 144/1200)
+       = 0,92 × 0,85 × 0,95 × 0,88 = 0,653752</div><p class=small>Приложение 2 к приказу № 688, пп. 13–19.</p></details></div>
+<div class="source">Источник: отчёт об опросе посетителей от 30.09.2025</div>
+</div>
+<div class="card">
+<h2>Разрешения на посещение</h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Год"><table class=""><thead><tr><th scope="col">Год</th><th scope="col">Выдано разрешений на посещение</th></tr></thead><tbody><tr><th scope="row">2023</th><td><input type="text" value="9 800" aria-label="Разрешений в 2023 году" class="w-6"></td></tr><tr><th scope="row">2024</th><td><input type="text" value="10 700" aria-label="Разрешений в 2024 году" class="w-6"></td></tr><tr><th scope="row">2025</th><td><input type="text" value="11 500" aria-label="Разрешений в 2025 году" class="w-6"></td></tr></tbody></table></div>
+<div class="computed"><div class="computed__label">Социально-экономический коэффициент</div><div class="computed__value">1,078125</div><div class="computed__note">Разрешений в 2025 году больше среднего за три года, поэтому коэффициент больше 1 и увеличивает ёмкость. Так устроена норма (п. 21, В-09).</div><details class="explain"><summary>Формула</summary><div class="formula">Cf_socec = 11 500 / ((9 800 + 10 700 + 11 500) / 3) = 11 500 / 10 666,67 = 1,078125</div></details></div>
+<div class="source">Источник: журнал выдачи разрешений 2023–2025</div>
+</div>
+<div class="card">
+<h2>Населённые пункты рядом</h2>
+<fieldset><legend>Есть ли населённые пункты в границах ООПТ или ближе 3 км от неё?</legend><div class="radio"><input type="radio" id="settl-0" name="settl" checked><div><label for="settl-0">Да</label></div></div><div class="conditional"><div class="field"><label for="settl-name">Какие и на каком расстоянии</label><div class="input-row"><input type="text" id="settl-name" name="settl-name" value="пос. Лесной, 2 км" class="w-20"></div></div></div><div class="radio"><input type="radio" id="settl-1" name="settl"><div><label for="settl-1">Нет</label><div class="hint">Тогда социокультурный коэффициент равен 1</div></div></div></fieldset>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Обращения за 2025 год"><table class=""><thead><tr><th scope="col">Обращения за 2025 год</th><th scope="col">С недовольством</th><th scope="col">Всего</th><th scope="col" class=num>Коэффициент</th></tr></thead><tbody><tr><th scope="row">Жители: отношение к туризму</th><td><input type="text" value="4" aria-label="Обращения жителей с недовольством" class="w-4"></td><td><input type="text" value="25" aria-label="Обращения жителей всего" class="w-4"></td><td class="num">0,84</td></tr><tr><th scope="row">Туристы: гостеприимство жителей</th><td><input type="text" value="3" aria-label="Обращения туристов с недовольством" class="w-4"></td><td><input type="text" value="60" aria-label="Обращения туристов всего" class="w-4"></td><td class="num">0,95</td></tr></tbody></table></div>
+<div class="computed"><div class="computed__label">Социокультурный коэффициент</div><div class="computed__value">0,798</div><div class="computed__note">0,84 × 0,95</div><details class="explain"><summary>Пункты</summary><p>Приложение 2 к приказу № 688, пп. 22–27.</p></details></div>
+<div class="source">Источник: журнал обращений граждан за 2025 год</div>
+</div>
+<div class="card">
+<h2>Кадры и инфраструктура</h2>
+<div class="grid-2">
+<div class="field"><label for="staff">Штатная численность</label><div class="hint" id="staff-hint">Основная деятельность учреждения</div><div class="input-row"><input type="text" id="staff" name="staff" value="80" class="w-4" aria-describedby="staff-hint"><span class="unit">ед.</span></div></div>
+<div class="field"><label for="staff-f">Занято штатных единиц на 31.12.2025</label><div class="input-row"><input type="text" id="staff-f" name="staff-f" value="68" class="w-4"><span class="unit">ед.</span></div></div>
+<div class="field"><label for="inf">Объектов туристской инфраструктуры есть</label><div class="input-row"><input type="text" id="inf" name="inf" value="24" class="w-4"><span class="unit">шт.</span></div></div>
+<div class="field"><label for="inf-p">Нужно дополнительно по плану на 3 года</label><div class="hint" id="inf-p-hint">По плану рекреационной деятельности</div><div class="input-row"><input type="text" id="inf-p" name="inf-p" value="6" class="w-4" aria-describedby="inf-p-hint"><span class="unit">шт.</span></div></div>
+</div>
+<div class="computed"><div class="computed__label">Коэффициент управленческой ёмкости</div><div class="computed__value">0,68</div><div class="computed__note">Обеспеченность кадрами 68 / 80 = 0,85 × обеспеченность инфраструктурой 24 / 30 = 0,8</div><details class="explain"><summary>Пункты</summary><p>Приложение 1 к приказу № 688.</p></details></div>
+<div class="source">Источник: штатное расписание на 31.12.2025; план рекреационной деятельности</div>
+</div>
+<div class="callout callout--neutral"><div class="callout__title">Если данных нет</div><p>Для этих коэффициентов действуют свои правила. ООПТ моложе 1 года — коэффициенты равны 1. Опросов не было и ООПТ старше 1 года — социальный коэффициент целиком равен 0,9 (п. 19), а не 0,9 по каждому вопросу. Значения 0,8 и 0,9 для экологических факторов (п. 12) сюда не переносятся.</p><p>У этой ООПТ (14 лет) все значения рассчитаны по данным.</p></div>
+<div class="actions"><a class="btn" href="calculation.html">Сохранить и вернуться к расчёту</a><a href="calculation.html">Отмена</a></div>
+</main></div></div>
+</body>
+</html>

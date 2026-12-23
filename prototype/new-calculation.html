@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новый расчёт — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><main id="main">
+<div class="narrow">
+<div class="crumbs"><a href="index.html">Расчёты</a> / Новый расчёт</div>
+<h1>Параметры расчётного периода</h1>
+<p class="lead">Эти данные определяют число дней, календарные сезоны и то, какие годы статистики понадобятся в следующих разделах. Остальные данные можно внести позже.</p>
+<div class="card">
+<div class="field"><label for="oopt">Особо охраняемая природная территория</label><div class="hint" id="oopt-hint">Список ООПТ, которыми управляет учреждение</div><select id="oopt" class="w-20" aria-describedby="oopt-hint"><option selected>Национальный парк «Демонстрационный»</option></select></div>
+<div class="computed"><div class="computed__label">Категория и возраст ООПТ</div><div class="computed__value">Национальный парк · 14 лет на начало периода</div><div class="computed__note">Создан 14.05.2012. Возраст определяет правила для случаев, когда данных нет: применяются правила для ООПТ старше 3 лет.</div></div>
+<div class="field"><label for="year">Год расчёта</label><div class="hint" id="year-hint">Статистику возьмём за 2025 год и за 2023–2025 годы</div><div class="input-row"><input type="text" id="year" name="year" value="2026" class="w-4" aria-describedby="year-hint"></div></div>
+<fieldset><legend>Расчётный период</legend><div class="hint">Единица времени, для которой определяется ёмкость: обычно туристский сезон или год (п. 12 Правил)</div>
+<div class="grid-2"><div class="field"><label for="start">Начало</label><div class="hint" id="start-hint">ДД.ММ.ГГГГ</div><div class="input-row"><input type="text" id="start" name="start" value="01.06.2026" class="w-6" aria-describedby="start-hint"></div></div><div class="field"><label for="end">Окончание</label><div class="hint" id="end-hint">ДД.ММ.ГГГГ</div><div class="input-row"><input type="text" id="end" name="end" value="30.09.2026" class="w-6" aria-describedby="end-hint"></div></div></div></fieldset>
+<div class="computed"><div class="computed__label">Дней в периоде</div><div class="computed__value">122 дня</div><div class="computed__note">Календарные сезоны в периоде: лето 01.06–31.08 (92 дня) и осень 01.09–30.09 (30 дней). В нормах площади на посетителя у лета и осени общий столбец, поэтому интервал один — «лето–осень», 122 дня.</div><details class="explain"><summary>Почему сезоны разделены именно так</summary><p>Приказ № 688 не задаёт даты сезонов. Календарные границы (весна 01.03–31.05, лето 01.06–31.08, осень 01.09–30.11, зима 01.12–28/29.02) — проектное допущение Р-12, оно ждёт подтверждения методолога (В-05). Високосный год и переход через год учитываются.</p></details></div>
+</div>
+<div class="card">
+<h2>Фактический туристский сезон 2026</h2>
+<p class="muted">Нужен для экологических факторов: число дней сезона за каждый год. На календарные сезоны и нормы площади не влияет. Можно заполнить позже.</p>
+<div class="grid-2"><div class="field"><label for="ts-start">Начало сезона</label><div class="input-row"><input type="text" id="ts-start" name="ts-start" value="01.06.2026" class="w-6"></div></div><div class="field"><label for="ts-end">Окончание сезона</label><div class="input-row"><input type="text" id="ts-end" name="ts-end" value="30.09.2026" class="w-6"></div></div></div>
+<div class="field"><label for="ts-src">Документ, которым установлен сезон</label><div class="hint" id="ts-src-hint">Вид, номер и дата документа. Без источника расчёт нельзя зафиксировать</div><div class="input-row"><input type="text" id="ts-src" name="ts-src" value="Приказ о режиме посещения № 15 от 20.03.2026" class="w-20" aria-describedby="ts-src-hint"></div></div>
+</div>
+<div class="card"><fieldset><legend>Что входит в расчёт?</legend><div class="radio"><input type="radio" id="scope-0" name="scope" checked><div><label for="scope-0">Вся ООПТ</label><div class="hint">Все действующие туристские объекты из реестра — сейчас 6. Результат — ПДРЕ ООПТ (п. 7 Правил).</div></div></div><div class="radio"><input type="radio" id="scope-1" name="scope"><div><label for="scope-1">Часть ООПТ — выбранные объекты</label><div class="hint">Результат называется ПДРЕ выбранных объектов, а не всей ООПТ (п. 3 Правил).</div></div></div></fieldset></div>
+<div class="actions"><a class="btn" href="calculation.html">Сохранить и перейти к расчёту</a><a href="index.html">Отмена</a></div>
+</div>
+</main></div>
+</body>
+</html>
