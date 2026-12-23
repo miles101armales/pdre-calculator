@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О-2 Маршрут «К водопаду» — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><div class="shell"><nav class="rail" aria-label="Разделы расчёта"><details open><summary>Разделы расчёта · готово 4 из 8</summary><div class="rail__calc"><strong><a href="calculation.html">Расчёт № 7</a></strong>НП «Демонстрационный» · 01.06–30.09.2026<br>Черновик: 4 из 5 разделов данных готовы</div><div class="rail__group">А. Период и состав</div><ol><li><a href="new-calculation.html">Параметры расчётного периода<span class="tag tag--done">Готово</span></a></li><li><a href="calculation.html#objects" aria-current="page">Туристские объекты<span class="tag tag--error">Есть ошибки</span></a></li></ol><div class="rail__group">Б. Общие данные ООПТ — один раз для всех объектов</div><ol><li><a href="eco-factors.html#area">Экологические факторы ООПТ<span class="tag tag--done">Готово</span></a></li><li><a href="area-data.html">Посетители, жители, кадры<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">В. Данные объектов</div><ol><li><a href="eco-factors.html#objects">Экологические ограничения объектов<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Г. Проверка и результат</div><ol><li><a href="check.html">Проверка исходных данных<span class="tag tag--todo">Можно начать</span></a></li><li><span>Результат и объяснение<span class="tag tag--muted">Недоступно</span></span></li><li><span>Фиксация и документ<span class="tag tag--muted">Недоступно</span></span></li></ol></details></nav><main class="main" id="main"><nav class="crumbs" aria-label="Навигационная цепочка"><a href="index.html">Расчёты</a> / <a href="calculation.html">Расчёт № 7</a> / <a href="calculation.html#objects">Туристские объекты</a> / О-2</nav>
+<div class="page-head"><div><span class="section-label">Туристский объект О-2 · маршрут</span><h1>Маршрут «К водопаду»</h1>
+<div class="meta"><span>Рекреационная зона национального парка</span><span>Сохранено 21.12.2026</span></div></div></div>
+<div class="callout callout--info"><p>Паспорт объекта общий для всех расчётов ООПТ. Изменения попадут во все черновики; зафиксированные расчёты не изменятся.</p></div>
+<div class="card">
+<h2>Как организовано посещение</h2>
+<p class="muted">Ответы определяют, по какому пункту Правил считается ёмкость.</p>
+<fieldset><legend>Сколько дней занимает прохождение маршрута?</legend><div class="radio"><input type="radio" id="days-0" name="days" checked><div><label for="days-0">Один день</label></div></div><div class="radio"><input type="radio" id="days-1" name="days"><div><label for="days-1">Несколько дней</label></div></div></fieldset><fieldset><legend>Вход на маршрут открыт только в установленные часы?</legend><div class="radio"><input type="radio" id="fixed-0" name="fixed" checked><div><label for="fixed-0">Да, вход и выход — строго в установленные часы</label><div class="hint">Например, по приказу о режиме посещения вход закрывается в 18:00</div></div></div><div class="radio"><input type="radio" id="fixed-1" name="fixed"><div><label for="fixed-1">Нет, время посещения не ограничено</label></div></div></fieldset>
+<p class="small muted">Вопросы о ночлеге и о нескольких входах задаются только для многодневных маршрутов.</p>
+<div class="method"><span class="section-label">Способ расчёта — определён по ответам</span><strong>Маршрут с фиксированным временем доступа</strong><p>Почему: вход открыт только в установленные часы, поэтому число групп в сутки ограничено временем до закрытия (пп. 15–16 Правил). Выбирать формулу не нужно.</p><details class="explain"><summary>Формула и обозначения</summary><div class="formula">Базовая ёмкость = Σ(g_p × GS) × t / t_p
+g_p = 1 + ⌊ v_p × (Ts − Td_p) / DG_p ⌋</div><dl class="legend"><dt>g_p</dt><dd>групп в сутки на участке p — вычисляется</dd><dt>GS</dt><dd>средний размер группы</dd><dt>t</dt><dd>дней в периоде — из параметров</dd><dt>t_p</dt><dd>дней на маршруте</dd><dt>Ts</dt><dd>время, когда маршрут открыт</dd><dt>Td_p</dt><dd>время прохождения участка</dd><dt>v_p</dt><dd>средняя скорость на участке</dd><dt>DG_p</dt><dd>расстояние между группами</dd><dt>⌊ ⌋</dt><dd>округление вниз до целого — норма п. 16</dd></dl></details></div>
+</div>
+<div class="card">
+<h2>Время и группы</h2>
+<div class="grid-2">
+<div class="field"><label for="ts">Сколько часов в сутки маршрут открыт</label><div class="hint" id="ts-hint">С 09:00 до 18:00 по приказу о режиме посещения. От 0 до 24 ч</div><div class="input-row"><input type="text" id="ts" name="ts" value="9" class="w-4" aria-describedby="ts-hint"><span class="unit">ч</span></div></div>
+<div class="field"><label for="gs">Средний размер группы, включая сопровождающих</label><div class="hint" id="gs-hint">Из журнала учёта групп за прошлый сезон. Допускается дробное среднее, например 11,5</div><div class="input-row"><input type="text" id="gs" name="gs" value="12" class="w-4" aria-describedby="gs-hint"><span class="unit">чел.</span></div></div>
+</div>
+<div class="computed"><div class="computed__label">Дней на маршруте</div><div class="computed__value">1 день</div><div class="computed__note">Маршрут однодневный</div></div>
+<div class="field"><label for="src">Документ-источник</label><div class="hint" id="src-hint">Вид, номер и дата. Без источника расчёт нельзя зафиксировать</div><div class="input-row"><input type="text" id="src" name="src" value="Паспорт маршрута № 4 от 12.03.2025" class="w-20" aria-describedby="src-hint"></div></div>
+</div>
+<div class="card">
+<h2>Участки маршрута</h2>
+<p class="muted">У однодневного маршрута один участок. Скорость не подставляется автоматически: справочно длина / время = 2,0 км/ч.</p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Участок"><table class=""><thead><tr><th scope="col">Участок</th><th scope="col">Длина, км</th><th scope="col">Расстояние между группами, км</th><th scope="col">Время прохождения с остановками, ч</th><th scope="col">Средняя скорость, км/ч</th><th scope="col" class=num>Групп в сутки</th></tr></thead><tbody><tr><th scope="row">1</th><td><input type="text" value="8,0" aria-label="Длина участка 1, км" class="w-4"></td><td><input type="text" value="1,0" aria-label="Расстояние между группами на участке 1, км" class="w-4"></td><td><input type="text" value="4,0" aria-label="Время прохождения участка 1, ч" class="w-4"></td><td><input type="text" value="2,0" aria-label="Средняя скорость на участке 1, км/ч" class="w-4"></td><td class="num"><strong>11</strong><span class=cell-sub>вычислено</span></td></tr></tbody></table></div>
+<div class="callout callout--ok"><div class="callout__title">Участок 1 проверен</div><p>Маршрут открыт 9 ч, участок проходится за 4 ч — группа успевает пройти участок до закрытия.</p></div>
+<details class="explain"><summary>Как получено 11 групп в сутки</summary><div class="formula">g_1 = 1 + ⌊ 2,0 × (9 − 4,0) / 1,0 ⌋ = 1 + ⌊ 10 ⌋ = 11</div><p class=small>Округление вниз до целого — требование п. 16 Правил.</p></details>
+</div>
+<div class="computed"><div class="computed__label">Базовая ёмкость маршрута, предварительно</div><div class="computed__value">16 104 чел. за период</div><div class="computed__note">Окончательное значение — на странице результата, вместе с поправочными коэффициентами.</div><details class="explain"><summary>Как рассчитано</summary><div class="formula">11 групп × 12 чел. × 122 дня / 1 день = 16 104</div></details></div>
+<div class="actions"><a class="btn" href="calculation.html">Сохранить и вернуться к расчёту</a><a href="calculation.html">Отмена</a></div>
+</main></div></div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Результат расчёта — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><div class="shell"><nav class="rail" aria-label="Разделы расчёта"><details open><summary>Разделы расчёта · готово 6 из 8</summary><div class="rail__calc"><strong><a href="calculation.html">Расчёт № 7</a></strong>НП «Демонстрационный» · 01.06–30.09.2026<br>Черновик: предварительный результат</div><div class="rail__group">А. Период и состав</div><ol><li><a href="new-calculation.html">Параметры расчётного периода<span class="tag tag--done">Готово</span></a></li><li><a href="calculation.html#objects">Туристские объекты<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Б. Общие данные ООПТ — один раз для всех объектов</div><ol><li><a href="eco-factors.html#area">Экологические факторы ООПТ<span class="tag tag--done">Готово</span></a></li><li><a href="area-data.html">Посетители, жители, кадры<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">В. Данные объектов</div><ol><li><a href="eco-factors.html#objects">Экологические ограничения объектов<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Г. Проверка и результат</div><ol><li><a href="check.html">Проверка исходных данных<span class="tag tag--done">Готово</span></a></li><li><a href="result.html" aria-current="page">Результат и объяснение<span class="tag tag--progress">Предварительный</span></a></li><li><a href="finalized.html">Фиксация и документ<span class="tag tag--todo">Можно зафиксировать</span></a></li></ol></details></nav><main class="main" id="main"><nav class="crumbs" aria-label="Навигационная цепочка"><a href="index.html">Расчёты</a> / <a href="calculation.html">Расчёт № 7</a> / Результат</nav>
+<div class="page-head"><div><h1>Результат расчёта</h1>
+<div class="meta"><span class="tag tag--progress">Предварительный</span><span>Проверено 23.12.2026 в 14:32</span></div></div></div>
+<div class="callout callout--info"><div class="callout__title">Черновик не зафиксирован</div><p>Данные ещё можно изменить. Для отчётности используется только зафиксированный расчёт.</p></div>
+<section class="answer" aria-labelledby="ans">
+<div class="answer__label" id="ans">ПДРЕ национального парка «Демонстрационный» — предварительно</div>
+<div class="answer__value">29 721 <small>человек за период 01.06–30.09.2026</small></div>
+<dl class="facts">
+<dt>Территория</dt><dd>ООПТ в целом: сумма по 5 туристским объектам (п. 7 Правил)</dd>
+<dt>Исключено</dt><dd>1 объект — О-6 «Тропа к гнездовьям»: заповедная зона, туризм не предусмотрен</dd>
+<dt>Период</dt><dd>122 дня; календарные сезоны лето и осень — один интервал норм (Р-12)</dd>
+<dt>Методика</dt><dd>Правила, утв. ПП РФ от 31.10.2023 № 1811; приказ Минприроды России от 08.12.2025 № 688</dd>
+<dt>Округление</dt><dd>До целого вниз. Для групп в сутки — норма (п. 16). Для базовой, потенциальной и предельной ёмкости — проектное решение Р-01, ждёт подтверждения (В-01)</dd>
+<dt>Использование</dt><dd>После фиксации — обоснование значения ПДРЕ для отчётности. Фиксация подтверждает техническую корректность расчёта; установление ПДРЕ — полномочие уполномоченного органа (п. 4 Правил).</dd>
+</dl>
+</section>
+<div class="card"><div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: По туристским объектам, чел. за период"><table class=""><caption>По туристским объектам, чел. за период</caption><thead><tr><th scope="col">Объект и способ расчёта</th><th scope="col" class=num>Базовая ёмкость</th><th scope="col" class=num>Экологический коэффициент</th><th scope="col" class=num>Все коэффициенты, произведение</th><th scope="col" class=num>Потенциальная ёмкость</th><th scope="col" class=num>ПДРЕ объекта</th></tr></thead><tbody><tr><th scope="row">О-1 Экотропа «Озёрная»<span class="cell-sub">Маршрут без ограничения времени</span></th><td class="num">43 920</td><td class="num">0,564734</td><td class="num">0,317636</td><td class="num">13 950</td><td class="num"><strong>9 486</strong></td></tr><tr><th scope="row">О-2 Маршрут «К водопаду»<span class="cell-sub">Маршрут с фиксированным временем</span></th><td class="num">16 104</td><td class="num">0,752979</td><td class="num">0,423514</td><td class="num">6 820</td><td class="num"><strong>4 637</strong></td></tr><tr><th scope="row">О-3 Маршрут «Хребтовый»<span class="cell-sub">Автономный многодневный маршрут</span></th><td class="num">7 808</td><td class="num">0,752979</td><td class="num">0,423514</td><td class="num">3 306</td><td class="num"><strong>2 248</strong></td></tr><tr><th scope="row">О-4 Визит-центр<span class="cell-sub">Площадной объект</span></th><td class="num">36 600</td><td class="num">0,752979</td><td class="num">0,423514</td><td class="num">15 500</td><td class="num"><strong>10 540</strong></td></tr><tr><th scope="row">О-5 Поляна у кордона<span class="cell-sub">Площадной объект</span></th><td class="num">9 760</td><td class="num">0,752979</td><td class="num">0,423514</td><td class="num">4 133</td><td class="num"><strong>2 810</strong></td></tr><tr class="row-off"><th scope="row">О-6 Тропа к гнездовьям</th><td class="num" colspan="5">Исключён: заповедная зона, туризм не предусмотрен (причина указана пользователем)</td></tr></tbody><tfoot><tr class="total"><th scope="row" colspan="5">ПДРЕ ООПТ — сумма по 5 объектам (п. 7 Правил)</th><td class="num">29 721</td></tr></tfoot></table></div></div>
+<div class="grid-2">
+<div class="card">
+<h2>Что повлияло на результат</h2>
+<p class="muted small">Коэффициенты, общие для всех объектов, — от сильного снижения к росту.</p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Коэффициент"><table class=""><thead><tr><th scope="col">Коэффициент</th><th scope="col" class=num>Значение</th><th scope="col">Почему такое</th></tr></thead><tbody><tr><th scope="row">Социальный</th><td class="num">0,653752</td><td>недовольство услугами — 15 % опрошенных</td></tr><tr><th scope="row">Управленческая ёмкость</th><td class="num">0,68</td><td>занято 68 из 80 ед.; инфраструктуры 24 из 30</td></tr><tr><th scope="row">Социокультурный</th><td class="num">0,798</td><td>обращения жителей 4 из 25</td></tr><tr><th scope="row">Социально-экономический</th><td class="num">1,078125</td><td>разрешений больше среднего — ёмкость растёт</td></tr></tbody></table></div>
+<p class="small">Экологический коэффициент — по объектам: 0,752979; у О-1 ниже, 0,564734, из-за проб воды с превышением.</p>
+</div>
+<div class="card">
+<h2>Принятые допущения</h2>
+<ul>
+<li>Р-01 — ёмкости округляются вниз (В-01)</li>
+<li>Р-07 — эрозия по суммам ООПТ, одно значение для всех объектов (В-02); исключённый О-6 в суммы не входит (В-17)</li>
+<li>Р-12 — календарные границы сезонов (В-05)</li>
+<li>Р-04 — объект в заповедной зоне исключён (В-04)</li>
+<li>Учреждение исключило 4 экологических фактора; причины — в документе расчёта</li>
+</ul>
+<p class="small muted">Все допущения печатаются в документе расчёта.</p>
+</div></div>
+<div class="card">
+<h2>Объяснение вычислений</h2>
+<div class="field"><label for="trace-obj">Показать шаги для объекта</label><select id="trace-obj" class="w-20"><option>О-1 Экотропа «Озёрная»</option><option selected>О-2 Маршрут «К водопаду»</option><option>О-3 Маршрут «Хребтовый»</option><option>О-4 Визит-центр</option><option>О-5 Поляна у кордона</option></select></div>
+<details class="explain" open><summary>Шаги расчёта О-2 — значения до и после округления</summary><div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Шаг"><table class=""><thead><tr><th scope="col">Шаг</th><th scope="col">Подстановка</th><th scope="col" class=num>До округления</th><th scope="col" class=num>Результат</th><th scope="col">Основание</th></tr></thead><tbody><tr><th scope="row">Способ расчёта</th><td>вход открыт только в установленные часы → маршрут с фиксированным временем доступа</td><td class="num">—</td><td class="num">—</td><td>пп. 15–16 Правил</td></tr><tr><th scope="row">Групп в сутки, участок 1</th><td>1 + ⌊2,0 × (9 − 4,0) / 1,0⌋</td><td class="num">11</td><td class="num">11</td><td>п. 16 — округление вниз (норма)</td></tr><tr><th scope="row">Базовая ёмкость</th><td>11 × 12 × 122 / 1</td><td class="num">16 104</td><td class="num">16 104</td><td>п. 15</td></tr><tr><th scope="row">Экологический коэффициент</th><td>0,926230 × 0,950820 × 0,855; водные объекты неприменимы</td><td class="num">0,752979</td><td class="num">не округляется</td><td>прил. 2, пп. 2–12</td></tr><tr><th scope="row">Все коэффициенты</th><td>0,752979 × 0,653752 × 1,078125 × 0,798</td><td class="num">0,423514</td><td class="num">не округляется</td><td>п. 10 Правил</td></tr><tr><th scope="row">Потенциальная ёмкость</th><td>16 104 × 0,423514</td><td class="num">6 820,2718</td><td class="num">6 820</td><td>п. 10; вниз — Р-01</td></tr><tr><th scope="row">ПДРЕ объекта</th><td>6 820 × 0,68</td><td class="num">4 637,6</td><td class="num">4 637</td><td>п. 8; вниз — Р-01</td></tr></tbody></table></div><p class=small>Коэффициенты показаны с 6 знаками; в расчёте используются точные значения. Источники: паспорт маршрута № 4 от 12.03.2025; акт обследования № 12 от 15.10.2025; отчёт об опросе от 30.09.2025.</p></details>
+</div>
+<div class="card">
+<h2>Фиксация</h2>
+<p>Проверка пройдена: ошибок нет, все исключения с причинами, источники данных указаны, решений специалиста не требуется.</p>
+<p>После фиксации расчёт нельзя изменить. Изменения — только в новом расчёте, созданном копией.</p>
+<div class="actions"><a class="btn" href="finalized.html">Зафиксировать расчёт</a><a class="btn btn--secondary" href="check.html">Изменить данные</a><a href="stale.html">Что будет при изменении данных после проверки</a></div>
+</div>
+</main></div></div>
+</body>
+</html>

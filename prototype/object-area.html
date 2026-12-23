@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О-5 Поляна у кордона — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><div class="shell"><nav class="rail" aria-label="Разделы расчёта"><details open><summary>Разделы расчёта · готово 4 из 8</summary><div class="rail__calc"><strong><a href="calculation.html">Расчёт № 7</a></strong>НП «Демонстрационный» · 01.06–30.09.2026<br>Черновик: 4 из 5 разделов данных готовы</div><div class="rail__group">А. Период и состав</div><ol><li><a href="new-calculation.html">Параметры расчётного периода<span class="tag tag--done">Готово</span></a></li><li><a href="calculation.html#objects" aria-current="page">Туристские объекты<span class="tag tag--error">Есть ошибки</span></a></li></ol><div class="rail__group">Б. Общие данные ООПТ — один раз для всех объектов</div><ol><li><a href="eco-factors.html#area">Экологические факторы ООПТ<span class="tag tag--done">Готово</span></a></li><li><a href="area-data.html">Посетители, жители, кадры<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">В. Данные объектов</div><ol><li><a href="eco-factors.html#objects">Экологические ограничения объектов<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Г. Проверка и результат</div><ol><li><a href="check.html">Проверка исходных данных<span class="tag tag--todo">Можно начать</span></a></li><li><span>Результат и объяснение<span class="tag tag--muted">Недоступно</span></span></li><li><span>Фиксация и документ<span class="tag tag--muted">Недоступно</span></span></li></ol></details></nav><main class="main" id="main"><nav class="crumbs" aria-label="Навигационная цепочка"><a href="index.html">Расчёты</a> / <a href="calculation.html">Расчёт № 7</a> / <a href="calculation.html#objects">Туристские объекты</a> / О-5</nav>
+<div class="page-head"><div><span class="section-label">Туристский объект О-5 · площадной</span><h1>Поляна у кордона</h1>
+<div class="meta"><span>Особо охраняемая зона национального парка</span><span>Сохранено 21.12.2026</span></div></div></div>
+<div class="card">
+<h2>Площадь на одного посетителя</h2>
+<p class="muted">Норму выбирает система по ответам и таблицам приказа № 688. Ввести её вручную нельзя.</p>
+<div class="field"><label for="fz">Функциональная зона национального парка</label><div class="hint" id="fz-hint">По положению о национальном парке</div><select id="fz" class="w-20" aria-describedby="fz-hint"><option>Заповедная зона</option><option selected>Особо охраняемая зона</option><option>Познавательного туризма</option><option>Рекреационная зона</option></select></div>
+<fieldset><legend>Как определяется норма площади на посетителя?</legend><div class="radio"><input type="radio" id="an-0" name="an"><div><label for="an-0">По типу объекта: музей, кордон, пляж, палаточные места…</label><div class="hint">Таблица 1 приказа № 688</div></div></div><div class="radio"><input type="radio" id="an-1" name="an" checked><div><label for="an-1">По природной зоне: объект не оборудован настилами, зона указана в кадастре ООПТ</label><div class="hint">Таблица 2</div></div></div><div class="conditional"><div class="field"><label for="zone">Природная зона / подзона по кадастру ООПТ</label><select id="zone" class="w-20"><option>Северная тайга</option><option>Средняя тайга</option><option selected>Южная тайга</option><option>Смешанные леса</option></select></div></div><div class="radio"><input type="radio" id="an-2" name="an"><div><label for="an-2">По таксации леса: для места посещения выполнена таксация</label><div class="hint">Таблица 3. Если таксация есть, используйте её: она точнее (Р-13)</div></div></div></fieldset>
+<div class="computed"><div class="computed__label">Площадь на одного посетителя</div>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Интервал периода"><table class=""><thead><tr><th scope="col">Интервал периода</th><th scope="col" class=num>Дней</th><th scope="col">Норма площади</th><th scope="col">Коэффициент зоны</th><th scope="col">Коэффициент сезона</th><th scope="col">Площадь на посетителя</th></tr></thead><tbody><tr><th scope="row">Лето–осень, 01.06–30.09</th><td class="num">122</td><td>15 000 м²<span class=cell-sub>табл. 2, южная тайга</span></td><td>2<span class=cell-sub>табл. 4, особо охраняемая зона</span></td><td>1,5<span class=cell-sub>табл. 5, лето и осень</span></td><td><strong>45 000 м²</strong></td></tr></tbody></table></div>
+<div class="computed__note">Весной у той же поляны коэффициент сезона 2 и площадь 60 000 м² на посетителя. Границы календарных сезонов — проектное допущение (Р-12).</div>
+<details class="explain"><summary>Формула и обозначения</summary><div class="formula">Площадь на посетителя (A_u) = A_n × I_z × I_s</div><dl class="legend"><dt>A_n</dt><dd>норма площади — табл. 1, 2 или 3</dd><dt>I_z</dt><dd>коэффициент функциональной зоны — табл. 4</dd><dt>I_s</dt><dd>коэффициент сезона — табл. 5, по календарному сезону интервала</dd></dl><p class=small>Приложение 3 к приказу Минприроды № 688, п. 2.</p></details>
+</div>
+</div>
+<div class="card">
+<h2>Площадь и режим посещения</h2>
+<div class="grid-3">
+<div class="field"><label for="a">Площадь, на которой проходит посещение</label><div class="hint" id="a-hint">Только используемая часть: 90 га</div><div class="input-row"><input type="text" id="a" name="a" value="900 000" class="w-6" aria-describedby="a-hint"><span class="unit">м²</span></div></div>
+<div class="field"><label for="t">Часов в сутки объект открыт</label><div class="hint" id="t-hint">От 0 до 24 ч</div><div class="input-row"><input type="text" id="t" name="t" value="12" class="w-4" aria-describedby="t-hint"><span class="unit">ч</span></div></div>
+<div class="field"><label for="td">Среднее время пребывания посетителя</label><div class="hint" id="td-hint">По наблюдениям сезона 2025 г.</div><div class="input-row"><input type="text" id="td" name="td" value="3" class="w-4" aria-describedby="td-hint"><span class="unit">ч</span></div></div>
+</div>
+<div class="computed"><div class="computed__label">Сколько раз за день место может смениться посетителями</div><div class="computed__value">4</div><div class="computed__note">12 ч / 3 ч — коэффициент возвращения (п. 13 Правил)</div></div>
+<div class="field"><label for="src">Документы-источники</label><div class="hint" id="src-hint">Вид, номер и дата документа</div><div class="input-row"><input type="text" id="src" name="src" value="Схема благоустройства поляны от 10.02.2025; журнал наблюдений 2025 г." class="w-full" aria-describedby="src-hint"></div></div>
+</div>
+<div class="computed"><div class="computed__label">Базовая ёмкость объекта, предварительно</div><div class="computed__value">9 760 чел. за период</div><div class="computed__note">Окончательное значение — на странице результата.</div><details class="explain"><summary>Как рассчитано</summary><div class="formula">900 000 м² / 45 000 м² × 4 × 122 дня = 20 × 4 × 122 = 9 760</div></details></div>
+<div class="actions"><a class="btn" href="calculation.html">Сохранить и вернуться к расчёту</a><a href="calculation.html">Отмена</a></div>
+</main></div></div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расчёт зафиксирован — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><div class="shell"><nav class="rail" aria-label="Разделы расчёта"><details open><summary>Разделы расчёта · готово 7 из 8</summary><div class="rail__calc"><strong><a href="calculation.html">Расчёт № 7</a></strong>НП «Демонстрационный» · 01.06–30.09.2026<br>Зафиксирован: 23.12.2026, 14:40</div><div class="rail__group">А. Период и состав</div><ol><li><a href="new-calculation.html">Параметры расчётного периода<span class="tag tag--done">Готово</span></a></li><li><a href="calculation.html#objects">Туристские объекты<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Б. Общие данные ООПТ — один раз для всех объектов</div><ol><li><a href="eco-factors.html#area">Экологические факторы ООПТ<span class="tag tag--done">Готово</span></a></li><li><a href="area-data.html">Посетители, жители, кадры<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">В. Данные объектов</div><ol><li><a href="eco-factors.html#objects">Экологические ограничения объектов<span class="tag tag--done">Готово</span></a></li></ol><div class="rail__group">Г. Проверка и результат</div><ol><li><a href="check.html">Проверка исходных данных<span class="tag tag--done">Готово</span></a></li><li><a href="result.html">Результат и объяснение<span class="tag tag--done">Готово</span></a></li><li><a href="finalized.html" aria-current="page">Фиксация и документ<span class="tag tag--final">Зафиксирован</span></a></li></ol></details></nav><main class="main" id="main"><nav class="crumbs" aria-label="Навигационная цепочка"><a href="index.html">Расчёты</a> / <a href="calculation.html">Расчёт № 7</a> / Фиксация и документ</nav>
+<div class="page-head"><div><h1>Расчёт № 7 зафиксирован</h1>
+<div class="meta"><span class="tag tag--final">Зафиксирован</span><span>23.12.2026 в 14:40 · Иванова А. П.</span></div></div></div>
+<div class="callout callout--ok"><p><strong>ПДРЕ ООПТ: 29 721 человек за период 01.06–30.09.2026.</strong> Расчёт больше не меняется: сохранены все исходные данные, результат и версии методики и алгоритма. Повторный расчёт по сохранённым данным даёт тот же результат.</p></div>
+<div class="callout callout--neutral"><div class="callout__title">Фиксация — не утверждение</div><p>Зафиксированный расчёт — обоснование значения ПДРЕ. Устанавливает ПДРЕ уполномоченный орган (п. 4 Правил). Значение используется в разделе 3 плана рекреационной деятельности национального парка (ПП № 1407).</p></div>
+<div class="card">
+<h2>Документ расчёта</h2>
+<p>Оба файла формируются из зафиксированного расчёта и содержат одинаковые данные.</p>
+<div class="actions"><a class="btn" href="#">Скачать PDF</a><a class="btn btn--secondary" href="#">Скачать XLSX</a><a class="btn btn--secondary" href="#">Создать копию для изменения</a></div>
+<p class="btn-note">Система не отправляет документ в Минприроды. Форма документа, подписание и канал передачи не утверждены (В-13) — передайте документ в порядке, принятом в учреждении.</p>
+</div>
+<h2>Предпросмотр PDF</h2>
+
+<article class="paper" aria-label="Предпросмотр документа расчёта, страница 1">
+<h2>Расчёт предельно допустимой рекреационной ёмкости</h2>
+<p style="text-align:center">ФГБУ «Национальный парк „Демонстрационный“» · расчёт № 7</p>
+<h3>1. Общие сведения</h3>
+<table><tbody>
+<tr><th scope="row">ООПТ</th><td>Национальный парк «Демонстрационный», создан 14.05.2012</td></tr>
+<tr><th scope="row">Охват</th><td>ООПТ в целом; туристских объектов 6, рассчитано 5, исключён 1</td></tr>
+<tr><th scope="row">Расчётный период</th><td>01.06–30.09.2026, 122 дня; интервал норм «лето–осень» (Р-12)</td></tr>
+<tr><th scope="row">Методика</th><td>Правила, утв. ПП РФ от 31.10.2023 № 1811; приказ Минприроды России от 08.12.2025 № 688 (в силе с 21.02.2026)</td></tr>
+<tr><th scope="row">Версии</th><td>методика RF-1811-2023__MNR-688-2025; алгоритм pdre-core 1.0.0; округление floor_bcc_pcc_rcc</td></tr>
+</tbody></table>
+<h3>2. Итог, чел. за период</h3>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Таблица: Объект"><table class=""><thead><tr><th scope="col">Объект</th><th scope="col" class=num>Базовая</th><th scope="col" class=num>Потенциальная</th><th scope="col" class=num>ПДРЕ</th></tr></thead><tbody><tr><th scope="row">О-1</th><td class="num">43 920</td><td class="num">13 950</td><td class="num">9 486</td></tr><tr><th scope="row">О-2</th><td class="num">16 104</td><td class="num">6 820</td><td class="num">4 637</td></tr><tr><th scope="row">О-3</th><td class="num">7 808</td><td class="num">3 306</td><td class="num">2 248</td></tr><tr><th scope="row">О-4</th><td class="num">36 600</td><td class="num">15 500</td><td class="num">10 540</td></tr><tr><th scope="row">О-5</th><td class="num">9 760</td><td class="num">4 133</td><td class="num">2 810</td></tr></tbody><tfoot><tr class="total"><th scope="row" colspan="3">ПДРЕ ООПТ (п. 7)</th><td class="num">29 721</td></tr></tfoot></table></div>
+<p>Исключён: О-6 «Тропа к гнездовьям» — заповедная зона, туризм не предусмотрен.</p>
+<h3>Далее в документе</h3>
+<ol start="3">
+<li>Исходные данные с единицами и источниками</li>
+<li>Поправочные коэффициенты, их происхождение и пункты актов</li>
+<li>Основания нормативных значений и решения специалиста</li>
+<li>Промежуточные вычисления до и после округления</li>
+<li>Принятые толкования Р-xx и открытые вопросы</li>
+</ol>
+<div class="paper__foot"><span>Зафиксирован 23.12.2026 в 14:40 · Иванова А. П.</span><span>Страница 1</span></div>
+</article>
+</main></div></div>
+</body>
+</html>

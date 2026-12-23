@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Состояния интерфейса — Калькулятор ПДРЕ (прототип)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top"><div class="top__in">
+<a class="brand" href="index.html">Калькулятор ПДРЕ</a>
+<span class="top__org">ФГБУ «Национальный парк „Демонстрационный“»</span>
+<nav class="top__nav" aria-label="Основное меню"><a href="index.html" aria-current="page">Расчёты</a></nav>
+<span class="top__user">Иванова А. П. · <a href="#">Выйти</a></span>
+</div></header>
+<aside class="proto-note" aria-label="О прототипе">Прототип для проверки навигации. Данные условные — контрольный пример из docs/validation-and-risks.md; расчётного ядра нет.</aside>
+<div class="wrap"><main id="main">
+<div class="crumbs"><a href="index.html">Расчёты</a> / Состояния интерфейса</div>
+<h1>Ошибки, предупреждения и невозможность расчёта</h1>
+<p class="lead">Каждое сообщение отвечает на три вопроса: что не так, почему (пункт акта) и что сделать. Коды — особые случаи из контрольных примеров.</p>
+<div class="error-summary" role="alert" tabindex="-1"><h2>Есть проблемы: 2</h2><ul>
+<li><a href="#td1">Время прохождения участка 1 (4 ч) больше, чем маршрут открыт (3 ч)</a></li>
+<li><a href="#gs2">Укажите средний размер группы</a></li></ul></div>
+<div class="state-grid">
+<div class="card"><div class="case-id">С-5 · ошибка у поля</div><div class="field field--error"><label for="td1">Время прохождения участка 1 с остановками</label><p class="error-msg" id="td1-error"><span class="visually-hidden">Ошибка: </span>Время прохождения участка (4 ч) больше, чем маршрут открыт (3 ч): группа не успеет пройти участок до закрытия. Проверьте время работы маршрута или время прохождения.</p><div class="input-row"><input type="text" id="td1" name="td1" value="4" class="w-4" aria-describedby="td1-error" aria-invalid="true"><span class="unit">ч</span></div></div></div>
+<div class="card"><div class="case-id">Не заполнено обязательное поле</div><div class="field field--error"><label for="gs2">Средний размер группы, включая сопровождающих</label><div class="hint" id="gs2-hint">Из журнала учёта групп за прошлый сезон</div><p class="error-msg" id="gs2-error"><span class="visually-hidden">Ошибка: </span>Укажите средний размер группы — без него нельзя рассчитать базовую ёмкость маршрута.</p><div class="input-row"><input type="text" id="gs2" name="gs2" value="" class="w-4" aria-describedby="gs2-hint gs2-error" aria-invalid="true"><span class="unit">чел.</span></div></div></div>
+</div>
+<h2>Расчёт невозможен — объект не получает ноль</h2>
+<div class="state-grid">
+<div class="card"><div class="case-id">С-4</div><div class="callout callout--error"><div class="callout__title">Заповедная зона: туризм не предусмотрен</div><p>Коэффициент зоны 0 (табл. 4 приказа № 688), норма площади на посетителя не определена. Исправьте зону, если она указана ошибочно, или исключите объект с причиной.</p></div></div>
+<div class="card"><div class="case-id">С-13</div><div class="callout callout--error"><div class="callout__title">Способ расчёта не установлен Правилами</div><p>Многодневный маршрут с одним входом, большой протяжённости, без ограничения времени: ни один из пп. 14, 15, 17 не применим. Уточните характеристики или дождитесь разъяснения (В-11).</p></div></div>
+<div class="card"><div class="case-id">С-12</div><div class="callout callout--error"><div class="callout__title">Деление на ноль: разрешений не выдавалось</div><p>Среднее число разрешений за 2023–2025 годы равно 0, социально-экономический коэффициент не определён (п. 20). Проверьте журнал разрешений.</p></div></div>
+<div class="card"><div class="case-id">С-18</div><div class="callout callout--warn"><div class="callout__title">Требуется уточнение данных</div><p>Пожароопасность: дней с закрытым доступом (130) больше, чем дней туристского сезона (122). Данные фактора требуют уточнения, поэтому объекты, к которым он применяется, не рассчитываются — здесь это все объекты ООПТ. Фиксация недоступна. Проверьте приказы о закрытии и даты сезона 2024 года.</p></div></div>
+</div>
+<h2>Нормативные значения и решения специалиста</h2>
+<div class="state-grid">
+<div class="card"><div class="case-id">С-2</div><div class="callout callout--info"><div class="callout__title">Применим, данных нет — нормативное значение</div><p>Эрозия применима, данных нет. ООПТ старше 3 лет → 0,8 (п. 12 абз. 3). В документе будет отмечено «нормативное значение: данных нет». Акт обследования маршрутов даст точное значение.</p></div></div>
+<div class="card"><div class="case-id">С-11</div><div class="callout callout--error"><div class="callout__title">Выборка опроса недостаточна</div><p>Опрошено 800 из 11 500 посетителей; при числе посетителей больше 10 000 нужно не менее 1 000 (п. 19). Опрос нельзя использовать. Укажите другой опрос или отметьте «опросы, отвечающие требованиям, не проводились» — тогда социальный коэффициент 0,9 (Р-08).</p></div></div>
+<div class="card"><div class="case-id">С-16 · требуется решение специалиста</div><div class="callout callout--warn"><div class="callout__title">Ровно 3 года со дня создания ООПТ</div><p>ООПТ создана 01.06.2023, период начинается 01.06.2026. Пункт 12 говорит о «менее трёх» и «более трёх» лет — этот день нормой не охвачен (В-12). Пока решения нет, фиксация недоступна.</p></div><fieldset><legend>Какое правило применить?</legend><div class="radio"><input type="radio" id="age3-0" name="age3"><div><label for="age3-0">Как к ООПТ моложе 3 лет: 0,9 каждому применимому фактору</label></div></div><div class="radio"><input type="radio" id="age3-1" name="age3" checked><div><label for="age3-1">Как к ООПТ старше 3 лет: по данным, без данных — 0,8</label></div></div></fieldset><div class="field"><label for="why">Обоснование</label><div class="hint" id="why-hint">Обязательно. Решение и обоснование попадут в документ расчёта</div><textarea id="why" aria-describedby="why-hint">Решение научно-технического совета № 5 от 10.12.2026</textarea></div></div>
+<div class="card"><div class="case-id">С-14</div><div class="callout callout--warn"><div class="callout__title">Сезоны с разными нормами: сумма по интервалам</div><p>Период 01.04–30.09, О-5 в особо охраняемой зоне: весна 61 день (коэффициент сезона 2) и лето–осень 122 дня (1,5). Базовая ёмкость = 3 660 + 9 760 = 13 420, одно округление в конце (Р-12б). Способ не подтверждён нормой (В-16): результат помечается и попадает в документ.</p></div></div>
+</div>
+<div class="card"><h2>Фиксация заблокирована</h2>
+<ul><li>О-6: расчёт невозможен — исключите объект с причиной или исправьте зону</li>
+<li>О-2: не указан средний размер группы</li>
+<li>Пожароопасность: требуется уточнение данных</li>
+<li>Возраст ровно 3 года: нужно решение специалиста</li></ul>
+<div class="actions"><a class="btn" role="link" aria-disabled="true">Зафиксировать расчёт</a><a href="#td1">Перейти к первой проблеме</a></div></div>
+</main></div>
+</body>
+</html>
