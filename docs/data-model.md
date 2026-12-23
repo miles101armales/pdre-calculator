@@ -186,7 +186,7 @@ CHECK согласованности типа:
 | finalized_at | timestamptz | NULL | — | |
 
 CHECK жизненного цикла:
-`(status = 'draft' AND finalized_at IS NULL AND input_snapshot IS NULL AND result IS NULL) OR (status = 'final' AND finalized_at IS NOT NULL AND engine_version IS NOT NULL AND input_snapshot IS NOT NULL AND result IS NOT NULL AND input_hash IS NOT NULL AND rcc_total IS NOT NULL AND input_hash = checked_input_hash AND total_kind IS NOT NULL)`. Последнее условие гарантирует, что зафиксирован именно проверенный вход.
+`(status = 'draft' AND finalized_at IS NULL AND input_snapshot IS NULL AND result IS NULL) OR (status = 'final' AND finalized_at IS NOT NULL AND engine_version IS NOT NULL AND input_snapshot IS NOT NULL AND result IS NOT NULL AND input_hash IS NOT NULL AND rcc_total IS NOT NULL AND checked_input_hash IS NOT NULL AND input_hash = checked_input_hash AND total_kind IS NOT NULL)`. Условия `checked_input_hash IS NOT NULL` и `input_hash = checked_input_hash` гарантируют, что зафиксирован именно проверенный вход. Проверка на NULL обязательна: при `checked_input_hash IS NULL` сравнение даёт NULL, а PostgreSQL считает CHECK со значением NULL выполненным ([документация PostgreSQL 16, 5.4.1](https://www.postgresql.org/docs/16/ddl-constraints.html#DDL-CONSTRAINTS-CHECK-CONSTRAINTS)).
 
 Индексы: (protected_area_id, calc_year DESC); (protected_area_id) WHERE status = 'final'.
 
@@ -261,9 +261,9 @@ stateDiagram-v2
   1. `SELECT … FROM calculation WHERE id = :id AND status = 'draft' FOR UPDATE` — нет строки → расчёт уже зафиксирован или удалён;
   2. `SELECT … FOR UPDATE` строк `calculation_object` расчёта и `SELECT … FOR SHARE` строк `protected_area`, `tourist_object` и `route_segment` его объектов. Параллельное изменение паспорта ждёт конца фиксации;
   3. сборка канонического входа из заблокированных строк и сравнение его SHA-256 с `checked_input_hash`. Не совпал → `ROLLBACK`, пользователь видит «результат устарел»;
-  4. прогон ядра на этом входе и запись `input_snapshot`, `result`, `input_hash`, `engine_version`, `rcc_total`, `total_kind` и полей `calculation_object`;
-  5. `UPDATE calculation SET status = 'final', finalized_at = now(), … WHERE id = :id AND status = 'draft' AND checked_input_hash = :hash`; затронута не одна строка → `ROLLBACK`;
-  6. `COMMIT`. После этого строки не меняются (триггеры, раздел 3), а CHECK `input_hash = checked_input_hash` не даёт зафиксировать непроверенный вход.
+  4. прогон ядра на этом входе и запись результатов в строки `calculation_object`. Расчёт в этот момент ещё `draft`, поэтому триггер `calculation_object` изменение пропускает;
+  5. **один** `UPDATE calculation SET status = 'final', finalized_at = now(), input_snapshot = :snapshot, result = :result, input_hash = :hash, engine_version = :engine, rcc_total = :total, total_kind = :kind WHERE id = :id AND status = 'draft' AND checked_input_hash = :hash`; затронута не одна строка → `ROLLBACK`. Снимок и смена статуса записываются одним оператором: для `draft` CHECK жизненного цикла требует `input_snapshot` и `result` равными NULL, поэтому отдельный `UPDATE` снимка до смены статуса нарушил бы ограничение;
+  6. `COMMIT`. После этого строки не меняются (триггеры, раздел 3), а CHECK `checked_input_hash IS NOT NULL AND input_hash = checked_input_hash` не даёт зафиксировать непроверенный вход.
 
 ## 5. История и неизменяемость
 
