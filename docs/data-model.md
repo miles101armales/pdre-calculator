@@ -17,6 +17,7 @@ erDiagram
     protected_area {
         bigint id PK
         varchar name UK
+        varchar managing_organization
         varchar category "national_park, reserve, other_federal"
         date established_on
     }
@@ -56,12 +57,15 @@ erDiagram
         date period_start
         date period_end
         int period_days "t, вычисляемое"
-        varchar season
+        date tourist_season_start
+        date tourist_season_end
+        text tourist_season_source
         varchar scope "whole, partial"
         varchar status "draft, final"
         jsonb area_inputs "коэффициенты уровня ООПТ"
         varchar methodology_code
         varchar engine_version
+        varchar rounding_policy
         jsonb input_snapshot
         jsonb result
         char input_hash
@@ -78,9 +82,12 @@ erDiagram
         jsonb eco_inputs
         varchar formula_code "qs, qp1, qp2, qp3"
         varchar calc_status "ok, invalid, impossible"
+        numeric bcc_raw
         int bcc
         numeric cf_product
+        numeric pcc_raw
         int pcc
+        numeric rcc_raw
         int rcc
     }
 ```
@@ -96,6 +103,7 @@ erDiagram
 | Поле | Тип | NULL | Ограничения | Назначение |
 |---|---|---|---|---|
 | name | varchar(255) | NOT NULL | UNIQUE | Наименование по положению об ООПТ |
+| managing_organization | varchar(500) | NOT NULL | — | Наименование учреждения, управляющего ООПТ (для документа расчёта, ФТ-14) |
 | category | varchar(20) | NOT NULL | CHECK IN (`national_park`, `reserve`, `other_federal`) | Определяет допустимые строки табл. 4/5 |
 | established_on | date | NOT NULL | — | Дата создания → возраст (Р-16) |
 
@@ -151,12 +159,14 @@ CHECK согласованности типа:
 | calc_year | smallint | NOT NULL | CHECK ≥ 2026 | Год расчёта (якорь «предыдущего года» и «3 лет») |
 | period_start, period_end | date | NOT NULL | CHECK period_end ≥ period_start AND period_end − period_start < 366 | Единица времени |
 | period_days | integer | NOT NULL | `GENERATED ALWAYS AS (period_end - period_start + 1) STORED` | t |
-| season | varchar(13) | NOT NULL | CHECK IN (`spring`, `summer_autumn`, `winter`, `mixed`) | Колонка табл. 5 для I_s (Р-12); лето и осень в табл. 5 объединены |
+| tourist_season_start, tourist_season_end | date | NULL | CHECK (оба NULL или оба заданы и end ≥ start) | Фактический туристский сезон года расчёта (раздел 5.3 спецификации): подсказка для дат периода, справка в документе. Для I_s **не используется** (Р-12) |
+| tourist_season_source | text | NOT NULL DEFAULT '' | CHECK (tourist_season_start IS NULL OR tourist_season_source <> '') | Документ-источник дат туристского сезона |
 | scope | varchar(7) | NOT NULL | CHECK IN (`whole`, `partial`) | Р-18 |
 | status | varchar(5) | NOT NULL DEFAULT 'draft' | CHECK IN (`draft`, `final`) | Жизненный цикл |
-| area_inputs | jsonb | NOT NULL DEFAULT '{}' | — | Ввод уровня ООПТ в черновике: перечень eco-факторов с обоснованием исключённых (п. 12 прил. 2), общие eco-данные, опрос, разрешения, обращения, штат, инфраструктура, источники |
+| area_inputs | jsonb | NOT NULL DEFAULT '{}' | — | Ввод уровня ООПТ в черновике: перечень eco-факторов с применимостью и обоснованием исключённых (п. 12 прил. 2), данные eco-факторов области `PROTECTED_AREA` по годам, даты туристских сезонов прошлых лет, опрос, разрешения, обращения, штат, инфраструктура, решения специалиста по возрасту (Р-16а), источники. Структура — раздел 2.6 |
 | methodology_code | varchar(64) | NOT NULL | — | `RF-1811-2023__MNR-688-2025` |
 | engine_version | varchar(20) | NULL | — | Версия ядра, которой зафиксирован результат |
+| rounding_policy | varchar(32) | NOT NULL DEFAULT 'floor_bcc_pcc_rcc' | CHECK IN (`floor_bcc_pcc_rcc`) | Политика округления BCC/PCC/RCC (Р-01). Определяется версией ядра; отдельное поле — чтобы политика была видна в списках и документе без разбора снимка. Новое значение добавляется вместе с новой версией ядра |
 | input_snapshot | jsonb | NULL | — | Полный вход ядра на момент фиксации |
 | result | jsonb | NULL | — | Полный выход ядра: результаты, промежуточные значения, трасса, применённые Р-xx |
 | input_hash | char(64) | NULL | — | SHA-256 канонического JSON `input_snapshot` |
@@ -178,13 +188,30 @@ CHECK жизненного цикла:
 | tourist_object_id | bigint | NOT NULL | FK, ON DELETE RESTRICT; UNIQUE (calculation_id, tourist_object_id) | |
 | included | boolean | NOT NULL DEFAULT true | CHECK (included OR exclusion_reason <> '') | Исключение только с причиной (Р-04) |
 | exclusion_reason | text | NOT NULL DEFAULT '' | — | |
-| eco_inputs | jsonb | NOT NULL DEFAULT '{}' | — | Экологические данные объекта и переопределения общих |
+| eco_inputs | jsonb | NOT NULL DEFAULT '{}' | — | Данные eco-факторов области `TOURIST_OBJECT` (eco6–eco8) и применимость факторов к объекту (раздел 2.6). Общие данные ООПТ здесь не дублируются |
 | formula_code | varchar(3) | NULL | CHECK IN (`qs`, `qp1`, `qp2`, `qp3`) | Выбранная ядром формула |
 | calc_status | varchar(10) | NULL | CHECK IN (`ok`, `invalid`, `impossible`) | Результат последней проверки |
-| bcc, pcc, rcc | integer | NULL | CHECK ≥ 0; CHECK (calc_status <> 'ok' OR (bcc, pcc, rcc) IS NOT NULL) | Результат |
+| bcc_raw, pcc_raw, rcc_raw | numeric(24,12) | NULL | CHECK ≥ 0 | Значения до округления: точное значение, приведённое к 12 знакам с `ROUND_FLOOR`, чтобы выполнялось `bcc ≤ bcc_raw < bcc + 1` |
+| bcc, pcc, rcc | integer | NULL | CHECK ≥ 0; CHECK (calc_status <> 'ok' OR (bcc, pcc, rcc) IS NOT NULL); CHECK (bcc ≤ bcc_raw AND bcc_raw < bcc + 1), то же для pcc и rcc | Результат после `ROUND_FLOOR` (Р-01) |
 | cf_product | numeric(20,12) | NULL | CHECK ≥ 0 | Π Cf |
 
 Индекс: (tourist_object_id) — история расчётов объекта.
+
+### 2.6. Структура JSONB ввода коэффициентов
+
+Схема задаётся и проверяется ядром (версия схемы `pdre-input/2`). Для каждого экологического фактора хранится одна запись в области его данных (`PROTECTED_AREA` → `area_inputs.eco`, `TOURIST_OBJECT` → `eco_inputs.eco`). Область фактора фиксирована версией алгоритма (раздел 6.1 спецификации), поэтому пользователь не может ввести общий фактор по объекту и наоборот.
+
+| Поле записи фактора | Значения | Назначение |
+|---|---|---|
+| `applicable` | `true` / `false` | Фактор в перечне учреждения (ООПТ) или имеет компонент у объекта |
+| `not_applicable_reason` | текст | Обязателен при `applicable = false` |
+| `data_status` | `provided` / `missing` / `needs_clarification` | Данные введены / данных нет / требуется уточнение (блокирует фиксацию) |
+| `years` или `values` | погодовые Lm/Tm или значения на дату | Исходные данные с единицами из спецификации |
+| `source` | вид, номер, дата документа | ФТ-15 |
+
+Вычисляемое ядром происхождение значения (`formula` / `default_0_9_age` / `default_0_8_no_data` / `rule_0_1_all_samples` / `not_applicable`) и ссылка на пункт акта пишутся не во ввод, а в `result` и трассу — так ввод нельзя «подогнать» под нужное значение.
+
+Решения специалиста по пороговому возрасту: `area_inputs.age_decisions = {"eco_exact_3_years": {"choice": "rule_0_9" | "rule_formula_0_8", "justification": "...", "decided_by": "...", "decided_at": "..."}, "soc_exact_1_year": {...}}`. Требуются, только если ядро выдало предупреждение Р-16а.
 
 ## 3. Бизнес-правила и целостность
 
@@ -194,7 +221,10 @@ CHECK жизненного цикла:
 | Согласованность полей с типом объекта | CHECK `tourist_object` |
 | Полнота данных для формулы | Ядро (ошибка «не заполнено» до расчёта) |
 | Зафиксированный расчёт неизменяем | Триггер `BEFORE UPDATE OR DELETE` на `calculation` и `calculation_object`: исключение, если `calculation.status = 'final'` (единственное разрешённое обновление — перевод `draft → final`) + проверка в сервисе |
-| Фиксация только без ошибок | Сервис: все `included` объекты имеют `calc_status = 'ok'` |
+| Фиксация только без ошибок | Сервис: все `included` объекты имеют `calc_status = 'ok'`; ни у одного фактора нет `data_status = needs_clarification`; при предупреждении о возрасте ровно 1 / 3 года есть решение специалиста (Р-16а) |
+| Неприменимый фактор не уменьшает Cf_eco | Ядро: фактор с `applicable = false` не входит в произведение; причина обязательна |
+| Нормативные значения 0,8 / 0,9 только для eco пп. 4–11 | Ядро: правило п. 12 реализовано только в модуле экологических коэффициентов |
+| Общие данные ООПТ вводятся один раз | Схема ввода: факторы `PROTECTED_AREA` есть только в `area_inputs` |
 | Исключение объекта только с причиной | CHECK `calculation_object` |
 | Объект, участвовавший в зафиксированном расчёте, не удаляется | FK RESTRICT; в UI — архивирование |
 | Одна версия методики на расчёт | Поле `methodology_code` в `calculation` |
@@ -229,11 +259,16 @@ stateDiagram-v2
 | Что | Где |
 |---|---|
 | Исходные параметры | `input_snapshot` (полностью); в черновике — паспорта + `area_inputs` + `eco_inputs` |
+| Дата создания ООПТ, возраст, решения по пороговому возрасту | `protected_area.established_on`; копия и возраст — `input_snapshot.protected_area`; решения — `input_snapshot.area_level.age_decisions` |
+| Расчётный период, фактический туристский сезон | `calculation.period_start/period_end`, `tourist_season_*`; копия — `input_snapshot.period` |
+| Календарные сезонные интервалы и применённые I_s | `result.period.season_intervals` (даты, дни, сезон) и `result.objects[*].trace` (I_s, A_u по интервалу); код границ `calendar_v1` — `input_snapshot.policies` |
+| Применимость, область данных, состояние, источник и происхождение значения каждого фактора | Ввод — `input_snapshot` (`applicable`, `data_status`, `source`); происхождение значения и пункт акта — `result.objects[*].cf.eco.factors[*]` |
+| Политика округления | `calculation.rounding_policy` и `input_snapshot.policies.rounding` |
 | Коэффициенты (Cf, MC, A_u, I_z, I_s, A_n) | Вход — в `input_snapshot`; вычисленные значения — в `result`; Π Cf — в `calculation_object.cf_product` |
 | Версия методики | `calculation.methodology_code` |
 | Версия алгоритма | `calculation.engine_version` |
 | Промежуточные результаты | `result.objects[*].trace` (каждый шаг: формула, подстановка, значение до/после округления, пункт акта) |
-| Итоговые результаты | `calculation_object.bcc/pcc/rcc`, `calculation.rcc_total` и `result` |
+| Исходные (до округления) и округлённые результаты | `calculation_object.*_raw` и `bcc/pcc/rcc`, `calculation.rcc_total`; в трассе — `raw` и `rounded` каждого шага |
 
 ## 6. Нормализация, денормализация, JSONB
 
@@ -246,19 +281,36 @@ stateDiagram-v2
 
 ```json
 {
-  "schema": "pdre-input/1",
+  "schema": "pdre-input/2",
   "methodology_code": "RF-1811-2023__MNR-688-2025",
-  "protected_area": {"category": "national_park", "established_on": "2012-05-14", "age_years": 14},
-  "period": {"calc_year": 2026, "start": "2026-06-01", "end": "2026-09-30", "t": 122, "season": "summer_autumn"},
+  "policies": {"rounding": "floor_bcc_pcc_rcc", "seasons": "calendar_v1", "season_aggregation": "sum_raw_floor_once"},
+  "protected_area": {"name": "Национальный парк «Демонстрационный»", "managing_organization": "ФГБУ «Национальный парк „Демонстрационный“»",
+                     "category": "national_park", "established_on": "2012-05-14", "age_on_period_start": "14 лет", "age_class": "gt3"},
+  "period": {"calc_year": 2026, "start": "2026-06-01", "end": "2026-09-30", "t": 122,
+             "tourist_season": {"start": "2026-06-01", "end": "2026-09-30", "source": "Приказ № 15 от 20.03.2026"}},
   "objects": [{
-    "id": 2, "name": "Маршрут «К водопаду»", "kind": "linear", "zone_code": "np_recreational",
-    "answers": {"days": 1, "is_autonomous": false, "is_fixed_time": true},
-    "Ts": "9", "GS": "12", "tp": 1,
-    "segments": [{"p": 1, "DT": "8", "DG": "1", "Td": "4", "v": "2"}],
-    "eco": {"eco4": {"lin": {"Lm": "400", "Tm": "8000"}, "source": "Акт обследования № 12 от 15.10.2025"}}
+    "id": 1, "name": "Экотропа «Озёрная»", "kind": "linear", "zone_code": "np_recreational",
+    "answers": {"days": 1, "is_autonomous": false, "is_fixed_time": false},
+    "Ts": "12", "GS": "10", "tp": 1,
+    "segments": [{"p": 1, "DT": "6", "DG": "0.5", "Td": "4"}],
+    "eco": {
+      "eco7": {"applicable": true, "data_status": "provided", "values": {"Lm": 2, "Tm": 8}, "source": "Протокол испытаний № 31 от 12.08.2025"},
+      "eco6": {"applicable": false, "not_applicable_reason": "Не в перечне учреждения"}
+    }
   }],
   "area_level": {
-    "eco_shared": {"eco1": {"years": {"2023": ["8", "120"], "2024": ["10", "123"], "2025": ["9", "123"]}}},
+    "eco": {
+      "eco1": {"applicable": true, "data_status": "provided",
+               "years": {"2023": {"Lm": 8, "season": ["2023-06-01", "2023-09-28"]},
+                         "2024": {"Lm": 10, "season": ["2024-06-01", "2024-10-01"]},
+                         "2025": {"Lm": 9, "season": ["2025-06-01", "2025-10-01"]}},
+               "source": "Приказы о закрытии посещения 2023–2025"},
+      "eco4": {"applicable": true, "data_status": "provided",
+               "values": {"Lm_lin": 2200, "Tm_lin": 44000, "Lm_area": 90035, "Tm_area": 900350},
+               "source": "Акт обследования № 12 от 15.10.2025"},
+      "eco3": {"applicable": false, "not_applicable_reason": "Затоплений и подтоплений на ООПТ нет"}
+    },
+    "age_decisions": {},
     "social": {"visitors_prev_year": 11500, "survey": {"date": "2025-09-30", "respondents": 1200, "Lm": [96, 180, 60, 144]}},
     "socec": {"permits": {"2023": 9800, "2024": 10700, "2025": 11500}},
     "soccult": {"settlements_within_3km": true, "Lm13": 4, "Tm13": 25, "Lm14": 3, "Tm14": 60},
@@ -267,4 +319,4 @@ stateDiagram-v2
 }
 ```
 
-В примере для eco1 даны погодовые пары (дни ограничения, длина сезона); их средние — 9 и 122 сут., как в контрольном примере.
+Для eco1 даны погодовые дни ограничения и даты туристского сезона; система вычисляет Tm за каждый год (120, 123, 123 сут.) и средние: Lm1 = 9, Tm1 = 122 сут., как в контрольном примере. Eco4 вводится суммами по объектам ООПТ (пример 1.3 в validation-and-risks.md).

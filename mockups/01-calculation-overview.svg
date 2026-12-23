@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-label="01 Расчёт: параметры и состав объектов">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-label="01 Расчёт: параметры и состав объектов">
 <title>01 Расчёт: параметры и состав объектов</title>
-<rect x="0" y="0" width="1280" height="860" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
 <rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
 <text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
 <text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
 <text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
-<rect x="0" y="52" width="210" height="808" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="0" y="52" width="210" height="848" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 <text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
 <rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
 <text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
 <text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
 <text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Расчёты ПДРЕ / НП «Демонстрационный» / Черновик № 7</text>
-<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Расчёт ПДРЕ — 2026, сезон «лето–осень»</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Расчёт ПДРЕ — 2026, период 01.06–30.09.2026</text>
 <text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Статус: черновик · методика ПП № 1811 + приказ Минприроды № 688 (с 21.02.2026)</text>
 <rect x="230" y="148" width="118.2" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
 <text x="289.1" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">● 1 Параметры</text>
@@ -42,17 +42,21 @@
 <text x="1048" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">122</text>
 <text x="1142" y="272" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">дн.</text>
 <text x="1040" y="298" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">вычислено из дат</text>
-<text x="250" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Сезон периода (для I_s)</text>
-<rect x="250" y="346" width="330" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<text x="258" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Лето–осень</text>
-<text x="250" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">I_s (табл. 5 приказа № 688) берётся по сезону.</text>
-<text x="250" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Несколько сезонов — только если I_s объектов</text>
-<text x="250" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">в них одинаков (Р-12).</text>
-<text x="610" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Охват</text>
-<rect x="610" y="346" width="400" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-<text x="618" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ в целом (все действующие объекты)</text>
-<text x="610" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">п. 3, 5 ПП № 1811: расчёт для ООПТ</text>
-<text x="610" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">либо её отдельных частей</text>
+<text x="250" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Календарные сезоны в периоде (для I_s)</text>
+<rect x="250" y="346" width="380" height="30" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">лето 01.06–31.08 (92) · осень 01.09–30.09 (30)</text>
+<text x="250" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Вычислено. Границы сезонов — проектное допущение (Р-12).</text>
+<text x="250" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Лето и осень — один столбец табл. 5 → один интервал I_s.</text>
+<text x="650" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Фактический туристский сезон 2026</text>
+<rect x="650" y="346" width="260" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="658" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">01.06.2026 — 30.09.2026</text>
+<text x="650" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Источник: приказ № 15 от 20.03.2026.</text>
+<text x="650" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Нужен для Tm; I_s не меняет.</text>
+<text x="930" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Охват</text>
+<rect x="930" y="346" width="310" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="938" y="366" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ в целом</text>
+<text x="930" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">п. 3, 5 ПП № 1811: расчёт для ООПТ</text>
+<text x="930" y="407" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">либо её отдельных частей</text>
 <rect x="230" y="460" width="1030" height="330" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 <text x="250" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start">Туристские объекты в расчёте (6)</text>
 <rect x="1100" y="470" width="140" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
@@ -117,5 +121,5 @@
 <text x="370.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Исключить О-6 с причиной…</text>
 <rect x="1050" y="805" width="190" height="32" rx="6" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
 <text x="1145.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">Далее: коэффициенты</text>
-<text x="230" y="846" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md). Навигация по разделам свободная; статус раздела виден в шапке.</text>
+<text x="230" y="886" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md). Навигация по разделам свободная; статус раздела виден в шапке.</text>
 </svg>

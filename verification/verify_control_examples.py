@@ -9,10 +9,17 @@ docs/validation-and-risks.md точной рациональной арифме�
 Зависимости: только стандартная библиотека Python 3.10+.
 Источники формул: ПП РФ от 31.10.2023 № 1811 (пп. 7-17),
 приказ Минприроды России от 08.12.2025 № 688 (прил. 1-3).
-Правило округления BCC/PCC/RCC вниз — проектное решение (открытый вопрос В-01),
+Правило округления BCC/PCC/RCC вниз — проектное решение MVP (В-01),
 округление g_p вниз — норма (п. 16 ПП № 1811).
+
+Дополнительно проверяется способ вычислений, принятый для ядра (ADR-04):
+Decimal + ROUND_FLOOR с раздельным накоплением числителя и знаменателя.
+Он должен давать тот же целый результат, что и точные дроби.
 """
 
+import random
+from datetime import date, timedelta
+from decimal import ROUND_FLOOR, Context, Decimal as D, Inexact
 from fractions import Fraction as F
 from math import floor
 
@@ -71,7 +78,8 @@ def bcc_qp3(segments, GS, t):
 
 # ------------------------------------------------- Демонстрационный пример
 # Условные данные (не реальный парк): ФГБУ «Национальный парк "Демонстрационный"».
-# Расчётный год 2026, единица времени — сезон «лето-осень» 01.06–30.09.
+# Расчётный год 2026, расчётный период 01.06–30.09: календарные лето и осень (Р-12),
+# в табл. 5 у них общий столбец I_s.
 t = 122  # дней: июнь 30 + июль 31 + август 31 + сентябрь 30
 check("t, дней 01.06–30.09", 30 + 31 + 31 + 30, 122)
 
@@ -110,18 +118,23 @@ check("О-5 BCC", BCC5, 9760)
 # eco1 пожароопасность, eco2 погода, eco4 эрозия, eco7 водные объекты.
 eco1 = one_minus(9, 122)      # одинаково для всех объектов (данные по ООПТ)
 eco2 = one_minus(6, 122)
-eco4 = {
-    "О-1": one_minus(300, 6000),  # линейная часть; площадной части у объекта нет -> 1 (решение Р-07)
-    "О-2": one_minus(400, 8000),
-    "О-3": one_minus(1500, 30000),
-    "О-4": F(1),                  # Lm = 0 -> 1
-    "О-5": one_minus(45000, 900000),  # площадная часть
-}
-eco7 = {"О-1": one_minus(2, 8), "О-2": F(1), "О-3": F(1), "О-4": F(1), "О-5": F(1)}
+# eco4 (п. 7): данные собираются по ООПТ — суммарно по всем линейным
+# и всем площадным туристским объектам; одно значение для всех объектов.
+lm4_lin = 300 + 400 + 1500          # О-1, О-2, О-3, м
+tm4_lin = 6000 + 8000 + 30000
+lm4_area = 0 + 90035                # О-4, О-5, м²
+tm4_area = 350 + 900000
+eco4 = one_minus(lm4_lin, tm4_lin) * one_minus(lm4_area, tm4_area)
+check("eco4 линейный множитель", one_minus(lm4_lin, tm4_lin), F(95, 100))
+check("eco4 площадной множитель", one_minus(lm4_area, tm4_area), F(9, 10))
+# eco7 (п. 10): данные объекта; у О-2…О-5 нет поверхностных водных объектов ->
+# фактор неприменим к объекту и в произведение не входит.
+eco7 = {"О-1": one_minus(2, 8)}
 check("eco1", eco1, F(113, 122))
 check("eco2", eco2, F(116, 122))
 
-cf_eco = {k: eco1 * eco2 * eco4[k] * eco7[k] for k in eco4}
+OBJ = ["О-1", "О-2", "О-3", "О-4", "О-5"]
+cf_eco = {k: eco1 * eco2 * eco4 * eco7.get(k, F(1)) for k in OBJ}
 
 # Социальные (п. 13-19): опрошено 1200 из 11 500 посетителей (> 10 000, допустимо >= 1000)
 visitors, surveyed = 11500, 1200
@@ -153,27 +166,33 @@ for k, bcc in BCC.items():
     rcc = floor(pcc * MC)
     rows.append((k, bcc, cf_eco[k], prod, pcc, rcc))
 
+EXP_O1, EXP_O2, EXP_O3 = (13950, 9486), (6820, 4637), (3306, 2248)
+EXP_O4, EXP_O5, EXP_TOTAL = (15500, 10540), (4133, 2810), 29721
 EXPECTED = {  # значения, записанные в docs/validation-and-risks.md
-    "О-1": (15500, 10540),
-    "О-2": (7578, 5153),
-    "О-3": (3674, 2498),
-    "О-4": (18129, 12327),
-    "О-5": (4592, 3122),
+    "О-1": EXP_O1,
+    "О-2": EXP_O2,
+    "О-3": EXP_O3,
+    "О-4": EXP_O4,
+    "О-5": EXP_O5,
 }
 for k, bcc, ce, prod, pcc, rcc in rows:
     check(f"{k} PCC", pcc, EXPECTED[k][0])
     check(f"{k} RCC", rcc, EXPECTED[k][1])
 
 RCC_total = sum(r[5] for r in rows)
-check("RCC ООПТ (сумма, п. 7)", RCC_total, 33640)
+check("RCC ООПТ (сумма, п. 7)", RCC_total, EXP_TOTAL)
 
 # ------------------------------------------------- Особые случаи (КП-С)
 # С-1. ООПТ < 1 года: Cf_soc = 1, Cf_socec = 1, MPЧ = MPИ = 1, eco = 0,9 каждый
 c1_prod = F(9, 10) ** 2 * 1 * 1 * cf_soccult  # 2 eco-фактора по 0,9; soccult считается обычно
-check("С-1 PCC О-4", floor(BCC4 * c1_prod), floor(F(36600) * F(81, 100) * F(798, 1000)))
+check("С-1 PCC О-4", floor(BCC4 * c1_prod), 23657)
 check("С-1 RCC О-4 (MC=1)", floor(BCC4 * c1_prod) * 1, 23657)
-# С-2. ООПТ > 3 лет, данных по eco нет: каждый фактор перечня 0,8 (толкование Р-05)
+# С-2. ООПТ > 3 лет, данных по 4 применимым eco-факторам нет: каждый 0,8 (п. 12)
 check("С-2 Cf_eco при 4 факторах", F(8, 10) ** 4, F(4096, 10000))
+# С-15. ООПТ < 3 лет, данные есть: всё равно 0,9 каждому применимому фактору (п. 12)
+check("С-15 Cf_eco < 3 лет, 4 фактора", F(9, 10) ** 4, F(6561, 10000))
+# С-17. Фактор неприменим: не входит в произведение (3 применимых по 0,8)
+check("С-17 Cf_eco, 1 из 4 неприменим", F(8, 10) ** 3, F(512, 1000))
 # С-3. 100 % проб с превышением: Cf_eco7 = 0,1 (а не 0)
 check("С-3 eco7", F(1, 10), F(1, 10))
 # С-4. Iz = 0 (заповедная зона): Au = 0 -> расчёт по п. 12 невозможен (деление на 0)
@@ -194,13 +213,89 @@ rf10, raw10, b10 = bcc_qs(500, 7, 8, F("1.5"), 122)
 check("С-10 BCC дробная -> floor", (b10, raw10 > b10), (46476, True))
 
 
+# С-14. Период 01.04–30.09 для О-5: весна (I_s = 2) и лето–осень (I_s = 1,5).
+# Предлагаемое агрегирование (Р-12, требует подтверждения): сумма точных
+# BCC сезонных интервалов, округление вниз один раз.
+def days(a, b):
+    return (b - a).days + 1
+
+t_spring = days(date(2026, 4, 1), date(2026, 5, 31))
+t_summer_autumn = days(date(2026, 6, 1), date(2026, 9, 30))
+check("С-14 дней весна / лето–осень", (t_spring, t_summer_autumn), (61, 122))
+raw14 = (F(900000) / (15000 * 2 * 2) * 4 * t_spring
+         + F(900000) / (15000 * 2 * F("1.5")) * 4 * t_summer_autumn)
+check("С-14 BCC О-5 по интервалам", floor(raw14), 13420)
+
+# С-20. Период через границу года и високосный февраль (зима 2027/2028)
+check("С-20 t 01.12.2027–29.02.2028", days(date(2027, 12, 1), date(2028, 2, 29)), 91)
+check("С-20 t 01.12.2026–28.02.2027", days(date(2026, 12, 1), date(2027, 2, 28)), 90)
+
+
+# С-16. Возраст ровно 3 года на дату начала периода (Р-16)
+def age_class(established, ref):
+    try:
+        anniv3 = established.replace(year=established.year + 3)
+    except ValueError:  # 29 февраля
+        anniv3 = date(established.year + 3, 3, 1)
+    if ref < anniv3:
+        return "lt3"
+    return "eq3" if ref == anniv3 else "gt3"
+
+ref = date(2026, 6, 1)
+check("С-16 создана 01.06.2023 -> ровно 3", age_class(date(2023, 6, 1), ref), "eq3")
+check("С-16 создана 02.06.2023 -> менее 3", age_class(date(2023, 6, 2), ref), "lt3")
+check("С-16 создана 31.05.2023 -> более 3", age_class(date(2023, 5, 31), ref), "gt3")
+
+
+# --------------------------- Decimal + ROUND_FLOOR (способ ядра, ADR-04)
+EXACT = Context(prec=80, traps=[Inexact])
+
+
+def floor_ratio(num_factors, den_factors):
+    """Точные произведения числителей и знаменателей, одно деление с ROUND_FLOOR."""
+    num, den = D(1), D(1)
+    for x in num_factors:
+        num = EXACT.multiply(num, D(str(x)))
+    for x in den_factors:
+        den = EXACT.multiply(den, D(str(x)))
+    q = Context(prec=80, rounding=ROUND_FLOOR).divide(num, den)
+    return int(q.to_integral_value(rounding=ROUND_FLOOR))
+
+
+def frac_parts(fr):
+    return fr.numerator, fr.denominator
+
+
+for k in OBJ:
+    prod = cf_eco[k] * cf_soc * cf_socec * cf_soccult
+    n, d_ = frac_parts(BCC[k] * prod)
+    check(f"{k} PCC: Decimal ROUND_FLOOR = Fraction", floor_ratio([n], [d_]), floor(BCC[k] * prod))
+
+rng = random.Random(1811)
+mismatch = 0
+for _ in range(10000):
+    bcc = rng.randint(1, 100000)
+    lms = [(rng.randint(0, 50), rng.randint(51, 400)) for _ in range(6)]
+    nums = [bcc] + [tm - lm for lm, tm in lms]
+    dens = [tm for _, tm in lms]
+    exact = F(bcc)
+    for lm, tm in lms:
+        exact *= 1 - F(lm, tm)
+    if floor_ratio(nums, dens) != floor(exact):
+        mismatch += 1
+check("Decimal ROUND_FLOOR = Fraction на 10 000 случайных входов", mismatch, 0)
+# Граница: точное целое не должно превращаться в n − 1
+check("граница: 15 500 × 113/113", floor_ratio([15500, 113], [113]), 15500)
+
+
 if __name__ == "__main__":
     print("Объект | BCC | Cf_eco | ΠCf | PCC | RCC")
     for k, bcc, ce, prod, pcc, rcc in rows:
         print(f"{k} | {bcc} | {fmt(ce)} | {fmt(prod)} | {pcc} | {rcc}")
     print(f"Cf_soc={fmt(cf_soc)} Cf_socec={fmt(cf_socec)} Cf_soccult={fmt(cf_soccult)} MC={fmt(MC)}")
     print(f"RCC ООПТ = {RCC_total}")
-    print(f"О-1 точная BCC*ΠCf = {fmt(BCC1 * rows[0][3], 4)}")
+    print(f"О-1 точная BCC*ΠCf = {fmt(BCC1 * rows[0][3], 4)}; PCC*MC = {fmt(rows[0][4] * MC, 4)}")
+    print(f"О-1 PCC*MC через Decimal ROUND_FLOOR = {floor_ratio([rows[0][4], 68], [100])}")
     print()
     failed = [c for c in CHECKS if not c[3]]
     for name, a, e, ok in CHECKS:

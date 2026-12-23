@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="960" viewBox="0 0 1280 960" role="img" aria-label="04 Коэффициенты уровня ООПТ">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="985" viewBox="0 0 1280 985" role="img" aria-label="04 Коэффициенты уровня ООПТ">
 <title>04 Коэффициенты уровня ООПТ</title>
-<rect x="0" y="0" width="1280" height="960" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="985" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
 <rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
 <text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
 <text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
 <text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
-<rect x="0" y="52" width="210" height="908" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="0" y="52" width="210" height="933" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 <text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
 <rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
 <text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
@@ -118,11 +118,12 @@
 <text x="1112" y="670" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ед.</text>
 <text x="920" y="696" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">план рекреац. деятельности НП</text>
 <text x="250" y="760" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">MP_Ч = 68 / 80 = 0,85    MP_И = 24 / (24 + 6) = 0,80    MC = 0,85 × 0,80 = 0,68</text>
-<rect x="230" y="800" width="1030" height="70" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
-<rect x="230" y="800" width="5" height="70" fill="#0969da"/>
-<text x="246" y="821" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Правила по умолчанию — подставляются автоматически и подписываются в отчёте</text>
-<text x="246" y="840" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ моложе 1 года: Cf_soc = 1, Cf_socec = 1, MP_Ч = MP_И = 1.  Посетителей ≤ 1 000: Cf_soc = 1.  Опросов не было (ООПТ старше 1 года): Cf_soc = 0,9.</text>
-<text x="246" y="857" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Нет населённых пунктов ≤ 3 км: Cf_soccult = 1.  У этой ООПТ (14 лет) умолчания не применяются — все значения рассчитаны по данным.</text>
-<text x="230" y="920" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Источники: отчёт об опросе от 30.09.2025; журнал разрешений; журнал обращений; штатное расписание на 31.12.2025; план рекреационной деятельности.</text>
-<text x="230" y="946" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+<rect x="230" y="800" width="1030" height="87" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="230" y="800" width="5" height="87" fill="#0969da"/>
+<text x="246" y="821" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Нормативные значения уровня ООПТ — свои для каждого коэффициента, подписываются в документе</text>
+<text x="246" y="840" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Меньше 1 года: Cf_soc = 1, Cf_socec = 1, MP_Ч = MP_И = 1.  Посетителей ≤ 1 000: Cf_soc = 1.  Больше 1 года, опросов не было: итоговый Cf_soc = 0,9 (п. 19), не 0,9⁴.</text>
+<text x="246" y="857" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Нет населённых пунктов ≤ 3 км: Cf_soccult = 1.  Правила 0,8 / 0,9 экологических факторов (п. 12) сюда не переносятся.</text>
+<text x="246" y="874" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Ровно 1 год и опросов не было → решение специалиста.  У этой ООПТ (14 лет) все значения рассчитаны по данным.</text>
+<text x="230" y="935" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Источники: отчёт об опросе от 30.09.2025; журнал разрешений; журнал обращений; штатное расписание на 31.12.2025; план рекреационной деятельности.</text>
+<text x="230" y="971" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
 </svg>
