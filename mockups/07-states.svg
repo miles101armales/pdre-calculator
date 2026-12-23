@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880" role="img" aria-label="07 Состояния: ошибки, отсутствие данных, невозможность расчёта">
+<title>07 Состояния: ошибки, отсутствие данных, невозможность расчёта</title>
+<rect x="0" y="0" width="1280" height="880" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="828" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
+<rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Мокапы / Состояния интерфейса</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Состояния ошибок и невозможности расчёта</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Сообщение всегда: что не так → почему (пункт акта) → что сделать. Коды — из контрольных примеров С-xx</text>
+<rect x="230" y="146" width="510" height="104" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="230" y="146" width="5" height="104" fill="#cf222e"/>
+<text x="246" y="167" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Ошибка ввода · участок маршрута (С-5)</text>
+<text x="246" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Td_p = 4 ч больше времени доступности Ts = 3 ч.</text>
+<text x="246" y="203" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Группа не успевает пройти участок до закрытия маршрута,</text>
+<text x="246" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">формула п. 16 ПП № 1811 теряет смысл.</text>
+<text x="246" y="237" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Исправьте Ts или Td_p; поле подсвечено в карточке маршрута.</text>
+<text x="246" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Td_p — время прохождения участка 1</text>
+<rect x="246" y="284" width="300" height="30" rx="4" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<text x="254" y="304" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">4</text>
+<text x="538" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ч</text>
+<text x="246" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="normal" text-anchor="start">Больше Ts (3 ч) — см. сообщение выше</text>
+<rect x="230" y="354" width="510" height="87" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+<rect x="230" y="354" width="5" height="87" fill="#9a6700"/>
+<text x="246" y="375" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a6700" font-weight="bold" text-anchor="start">Не заполнено обязательное поле</text>
+<text x="246" y="394" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">О-2: не указан GS — средний размер группы.</text>
+<text x="246" y="411" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Где взять: журнал групп, книга учёта экскурсий.</text>
+<text x="246" y="428" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Расчёт объекта не выполняется, остальные — считаются.</text>
+<rect x="230" y="455" width="510" height="104" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="230" y="455" width="5" height="104" fill="#0969da"/>
+<text x="246" y="476" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Применим, данных нет → нормативное значение (С-2)</text>
+<text x="246" y="495" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">eco4 «Эрозия» применим, отмечено «данных нет». ООПТ старше</text>
+<text x="246" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">3 лет → Cf_eco4 = 0,8 (прил. 2 п. 12 абз. 3). В трассе:</text>
+<text x="246" y="529" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">«нормативное значение», пункт и отметка об отсутствии данных.</text>
+<text x="246" y="546" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Совет: акт обследования маршрутов даст точное значение.</text>
+<rect x="230" y="573" width="510" height="104" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="230" y="573" width="5" height="104" fill="#cf222e"/>
+<text x="246" y="594" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Выборка опроса недостаточна (С-11)</text>
+<text x="246" y="613" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Опрошено 800 из 11 500 посетителей; при &gt; 10 000 посетителей</text>
+<text x="246" y="630" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">нужно ≥ 1 000 (прил. 2 п. 19). Опрос нельзя использовать.</text>
+<text x="246" y="647" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Варианты: ввести другой опрос · отметить «опросы,</text>
+<text x="246" y="664" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">отвечающие требованиям, не проводились» → Cf_soc = 0,9 (Р-08).</text>
+<rect x="230" y="691" width="510" height="104" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="230" y="691" width="5" height="104" fill="#cf222e"/>
+<text x="246" y="712" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Требуется уточнение данных (С-18)</text>
+<text x="246" y="731" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">eco1: дней ограничения (130) больше дней турсезона (122).</text>
+<text x="246" y="748" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Фактор не рассчитывается, объекты помечены, фиксация</text>
+<text x="246" y="765" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">недоступна. Проверьте приказы о закрытии и даты сезона</text>
+<text x="246" y="782" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">2024 г.; укажите источник.</text>
+<rect x="750" y="146" width="510" height="87" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="750" y="146" width="5" height="87" fill="#cf222e"/>
+<text x="766" y="167" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Расчёт невозможен · I_z = 0 (С-4)</text>
+<text x="766" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">О-6 расположен в заповедной зоне НП: I_z = 0 (табл. 4) → A_u = 0.</text>
+<text x="766" y="203" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Туризм на участке с исключённым вмешательством не предусмотрен.</text>
+<text x="766" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Действия: исправить зону · исключить объект с причиной.</text>
+<rect x="750" y="247" width="510" height="104" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="750" y="247" width="5" height="104" fill="#cf222e"/>
+<text x="766" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Расчёт невозможен · формула не установлена (С-13)</text>
+<text x="766" y="287" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Многодневный маршрут, один вход, большая протяжённость,</text>
+<text x="766" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">без фиксированного времени: ни один из пп. 14, 15, 17</text>
+<text x="766" y="321" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">ПП № 1811 не применим. Уточните характеристики или</text>
+<text x="766" y="338" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">дождитесь разъяснения (открытый вопрос В-11).</text>
+<rect x="750" y="365" width="510" height="70" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="750" y="365" width="5" height="70" fill="#cf222e"/>
+<text x="766" y="386" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Расчёт невозможен · деление на ноль (С-12)</text>
+<text x="766" y="405" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Среднее число разрешений за 2023–2025 = 0 → Cf_socec</text>
+<text x="766" y="422" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">не определён (прил. 2 п. 20). Проверьте журнал разрешений.</text>
+<rect x="750" y="449" width="510" height="104" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+<rect x="750" y="449" width="5" height="104" fill="#9a6700"/>
+<text x="766" y="470" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a6700" font-weight="bold" text-anchor="start">Агрегирование по сезонам не подтверждено нормой (С-14)</text>
+<text x="766" y="489" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Период 01.04–30.09, О-5 в особо охраняемой зоне: весна 61 дн.</text>
+<text x="766" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">(I_s = 2) и лето–осень 122 дн. (I_s = 1,5). BCC = 3 660 + 9 760 =</text>
+<text x="766" y="523" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">13 420 — сумма по интервалам, одно округление (Р-12б).</text>
+<text x="766" y="540" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Результат помечен и печатается; нужно подтверждение (В-16).</text>
+<rect x="750" y="567" width="510" height="104" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+<rect x="750" y="567" width="5" height="104" fill="#9a6700"/>
+<text x="766" y="588" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a6700" font-weight="bold" text-anchor="start">Ровно 3 года со дня создания (С-16)</text>
+<text x="766" y="607" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Создана 01.06.2023, период с 01.06.2026. П. 12 говорит о «менее</text>
+<text x="766" y="624" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">трёх» (0,9) и «более трёх» (0,8 без данных) — этот день не охвачен.</text>
+<text x="766" y="641" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Выберите правило и укажите обоснование; решение попадёт</text>
+<text x="766" y="658" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">в документ. До решения фиксация недоступна (В-12).</text>
+<rect x="750" y="685" width="510" height="160" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="766" y="713" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Фиксация заблокирована</text>
+<text x="766" y="737" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="normal" text-anchor="start">✗ О-6: расчёт невозможен — исключите или исправьте</text>
+<text x="766" y="757" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="normal" text-anchor="start">✗ О-2: не заполнено GS</text>
+<text x="766" y="777" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="normal" text-anchor="start">✗ eco1: требуется уточнение данных</text>
+<text x="766" y="797" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="normal" text-anchor="start">✗ возраст ровно 3 года: нужно решение специалиста</text>
+<rect x="766" y="805" width="200" height="32" rx="6" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+<text x="866.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="bold" text-anchor="middle">Зафиксировать расчёт</text>
+<rect x="980" y="805" width="170" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1065.0" y="826" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Перейти к ошибке</text>
+<text x="230" y="866" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+</svg>

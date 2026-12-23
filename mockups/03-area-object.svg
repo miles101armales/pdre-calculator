@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880" role="img" aria-label="03 Площадной объект: площадь на посетителя Au">
+<title>03 Площадной объект: площадь на посетителя Au</title>
+<rect x="0" y="0" width="1280" height="880" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="828" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="10" y="68" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">ООПТ и объекты</text>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">ООПТ и объекты / НП «Демонстрационный» / О-5</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Поляна у кордона</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Площадной туристский объект · расчёт BCC_qs (п. 12–13 ПП № 1811)</text>
+<rect x="230" y="146" width="600" height="560" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="174" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start">Площадь на одного посетителя A_u = A_n × I_z × I_s</text>
+<text x="250" y="194" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Приложение № 3 к приказу Минприроды № 688</text>
+<text x="250" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Функциональная зона (табл. 4)</text>
+<rect x="250" y="226" width="330" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="246" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">НП: особо охраняемая зона</text>
+<text x="600" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">I_z</text>
+<rect x="600" y="226" width="90" height="30" rx="4" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+<text x="608" y="246" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">2</text>
+<text x="600" y="272" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">табл. 4</text>
+<text x="250" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="start">Как определить норму A_n?</text>
+<text x="256" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">○  Табл. 1 — по типу объекта (музей, пляж, палаточные места…)</text>
+<text x="256" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">●  Табл. 2 — по природной зоне: она есть в кадастре ООПТ (п. 4)</text>
+<text x="256" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">○  Табл. 3 — по таксации леса в месте посещения (п. 5, приоритет)</text>
+<text x="250" y="416" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Природная зона / подзона</text>
+<rect x="250" y="422" width="330" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="442" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Южная тайга</text>
+<text x="250" y="468" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Объект не оборудован настилами — табл. 2 применима</text>
+<text x="600" y="416" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">A_n</text>
+<rect x="600" y="422" width="190" height="30" rx="4" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+<text x="608" y="442" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">15 000</text>
+<text x="782" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">м²</text>
+<text x="600" y="468" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">табл. 2</text>
+<text x="250" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Сезон расчёта (из параметров)</text>
+<rect x="250" y="512" width="330" height="30" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="532" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">Лето–осень</text>
+<text x="600" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">I_s</text>
+<rect x="600" y="512" width="190" height="30" rx="4" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+<text x="608" y="532" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">1,5</text>
+<text x="600" y="558" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">табл. 5, особо охр. зона</text>
+<rect x="250" y="596" width="560" height="70" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="250" y="596" width="5" height="70" fill="#0969da"/>
+<text x="266" y="617" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">A_u = 15 000 × 2 × 1,5 = 45 000 м² на посетителя</text>
+<text x="266" y="636" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Особо охраняемая зона: в 3 раза больше площади на посетителя, чем в рекреационной.</text>
+<text x="266" y="653" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Весной (I_s = 2) A_u было бы 60 000 м².</text>
+<rect x="850" y="146" width="410" height="560" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="870" y="174" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start">Параметры объекта</text>
+<text x="870" y="202" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">A — площадь, где осуществляется туризм</text>
+<rect x="870" y="208" width="370" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="878" y="228" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">900 000</text>
+<text x="1232" y="228" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">м²</text>
+<text x="870" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">= 90 га; только используемая часть;</text>
+<text x="870" y="269" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">источник: схема благоустройства</text>
+<text x="870" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">T — часов в сутки доступен</text>
+<rect x="870" y="302" width="170" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="878" y="322" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">12</text>
+<text x="1032" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ч</text>
+<text x="1070" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Td — среднее пребывание</text>
+<rect x="1070" y="302" width="170" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1078" y="322" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">3</text>
+<text x="1232" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ч</text>
+<text x="1070" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">наблюдения 2025 г.</text>
+<text x="870" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Rf = T / Td</text>
+<rect x="870" y="396" width="170" height="30" rx="4" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+<text x="878" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">4</text>
+<text x="870" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">коэффициент возвращения</text>
+<rect x="870" y="486" width="370" height="87" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="870" y="486" width="5" height="87" fill="#0969da"/>
+<text x="886" y="507" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Предпросмотр BCC_qs</text>
+<text x="886" y="526" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">A / A_u × Rf × t =</text>
+<text x="886" y="543" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">900 000 / 45 000 × 4 × 122 = 9 760 чел.</text>
+<text x="886" y="560" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Округление вниз (Р-01).</text>
+<rect x="230" y="726" width="1030" height="70" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="1"/>
+<rect x="230" y="726" width="5" height="70" fill="#cf222e"/>
+<text x="246" y="747" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#cf222e" font-weight="bold" text-anchor="start">Если бы объект был в заповедной зоне (как О-6)</text>
+<text x="246" y="766" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">I_z = 0 → A_u = 0 → деление на ноль: «Расчёт невозможен: туризм на участке с исключённым вмешательством не предусмотрен».</text>
+<text x="246" y="783" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Система не подставляет 0 вместо ёмкости; объект нужно перенести в другую зону (если ошибка ввода) или исключить с причиной.</text>
+<text x="230" y="866" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+</svg>

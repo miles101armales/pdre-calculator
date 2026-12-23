@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="985" viewBox="0 0 1280 985" role="img" aria-label="04 Коэффициенты уровня ООПТ">
+<title>04 Коэффициенты уровня ООПТ</title>
+<rect x="0" y="0" width="1280" height="985" rx="0" fill="#f4f6f8" stroke="#f4f6f8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="52" rx="0" fill="#24292f" stroke="#24292f" stroke-width="1"/>
+<text x="24" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="start">Калькулятор ПДРЕ</text>
+<text x="190" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="start">ФГБУ «Национальный парк &quot;Демонстрационный&quot;» (условный пример)</text>
+<text x="1256" y="32" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9d1d9" font-weight="normal" text-anchor="end">Иванова А. П.  ·  Выйти</text>
+<rect x="0" y="52" width="210" height="933" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">ООПТ и объекты</text>
+<rect x="10" y="104" width="190" height="32" rx="6" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="24" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a7f37" font-weight="bold" text-anchor="start">Расчёты ПДРЕ</text>
+<text x="24" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Нормативная база</text>
+<text x="230" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Расчёты ПДРЕ / Черновик № 7 / Коэффициенты ООПТ</text>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Коэффициенты уровня ООПТ</text>
+<text x="230" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Применяются ко всем объектам · приказ Минприроды № 688</text>
+<rect x="230" y="148" width="118.2" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="289.1" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 1 Параметры</text>
+<rect x="358.2" y="148" width="103.4" height="20" rx="10" fill="#ffebe9" stroke="#ffebe9" stroke-width="1"/>
+<text x="409.9" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cf222e" font-weight="bold" text-anchor="middle">! 2 Объекты</text>
+<rect x="471.6" y="148" width="177.4" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
+<text x="560.3000000000001" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">● 3 Коэффициенты ООПТ</text>
+<rect x="659.0" y="148" width="177.4" height="20" rx="10" fill="#dafbe1" stroke="#dafbe1" stroke-width="1"/>
+<text x="747.7" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="bold" text-anchor="middle">✓ 4 Экология объектов</text>
+<rect x="846.4" y="148" width="66.4" height="20" rx="10" fill="#eaeef2" stroke="#eaeef2" stroke-width="1"/>
+<text x="879.6" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="middle">5 Итог</text>
+<rect x="230" y="190" width="510" height="380" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Социальный Cf_soc (прил. 2, п. 13–19)</text>
+<text x="250" y="244" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Посетителей за 2025 г.</text>
+<rect x="250" y="250" width="220" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="270" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">11 500</text>
+<text x="462" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">чел.</text>
+<text x="490" y="244" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Опрос проводился?</text>
+<rect x="490" y="250" width="230" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="498" y="270" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">Да, 30.09.2025</text>
+<text x="490" y="296" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">не ранее 1 года до года расчёта ✓</text>
+<text x="250" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Опрошено</text>
+<rect x="250" y="336" width="220" height="30" rx="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
+<text x="258" y="356" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">1 200</text>
+<text x="462" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">чел.</text>
+<text x="250" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">✓ достаточно: посетителей &gt; 10 000,</text>
+<text x="250" y="398" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a7f37" font-weight="normal" text-anchor="start">требуется ≥ 1 000 (иначе ≥ 10 %)</text>
+<rect x="250" y="420" width="470" height="120" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="250" y="420" width="470" height="24" fill="#eaeef2"/>
+<text x="258" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Фактор</text>
+<text x="558" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Lm</text>
+<text x="638" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Cf</text>
+<line x1="250" y1="444" x2="720" y2="444" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="462" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Удовлетворённость (Lm9)</text>
+<text x="558" y="462" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">96</text>
+<text x="638" y="462" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9200</text>
+<line x1="250" y1="468" x2="720" y2="468" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="486" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Услуги и инфраструктура (Lm10)</text>
+<text x="558" y="486" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">180</text>
+<text x="638" y="486" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8500</text>
+<line x1="250" y1="492" x2="720" y2="492" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="510" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Управленческие действия (Lm11)</text>
+<text x="558" y="510" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">60</text>
+<text x="638" y="510" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9500</text>
+<line x1="250" y1="516" x2="720" y2="516" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Плотность контактов (Lm12)</text>
+<text x="558" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">144</text>
+<text x="638" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8800</text>
+<text x="250" y="560" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">Cf_soc = 0,92 × 0,85 × 0,95 × 0,88 = 0,6538</text>
+<rect x="760" y="190" width="500" height="180" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="780" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Социально-экономический Cf_socec (п. 20–21)</text>
+<rect x="780" y="232" width="440" height="52" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="780" y="232" width="440" height="26" fill="#eaeef2"/>
+<text x="788" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start"></text>
+<text x="928" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2023</text>
+<text x="1028" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2024</text>
+<text x="1128" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">2025</text>
+<line x1="780" y1="258" x2="1220" y2="258" stroke="#d0d7de" stroke-width="1"/>
+<text x="788" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Разрешений, шт.</text>
+<text x="928" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">9 800</text>
+<text x="1028" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">10 700</text>
+<text x="1128" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">11 500</text>
+<text x="780" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">Cf_socec = 11 500 / 10 666,67 = 1,0781</text>
+<rect x="780" y="328" width="460" height="20" rx="10" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1"/>
+<text x="1010.0" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0969da" font-weight="bold" text-anchor="middle">i  &gt; 1: ёмкость увеличивается — норма не ограничивает (В-09)</text>
+<rect x="760" y="390" width="500" height="180" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="780" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Социокультурный Cf_soccult (п. 22–27)</text>
+<text x="780" y="442" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Населённые пункты в границах или ≤ 3 км: Да (пос. Лесной, 2 км)</text>
+<rect x="780" y="454" width="440" height="72" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="780" y="454" width="440" height="24" fill="#eaeef2"/>
+<text x="788" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Обращения за 2025 г.</text>
+<text x="1018" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Lm</text>
+<text x="1078" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Tm</text>
+<text x="1138" y="472" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Cf</text>
+<line x1="780" y1="478" x2="1220" y2="478" stroke="#d0d7de" stroke-width="1"/>
+<text x="788" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Жители: недовольство туризмом</text>
+<text x="1018" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">4</text>
+<text x="1078" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">25</text>
+<text x="1138" y="496" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,8400</text>
+<line x1="780" y1="502" x2="1220" y2="502" stroke="#d0d7de" stroke-width="1"/>
+<text x="788" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">Туристы: гостеприимство</text>
+<text x="1018" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">3</text>
+<text x="1078" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">60</text>
+<text x="1138" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">0,9500</text>
+<text x="780" y="552" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">Cf_soccult = 0,84 × 0,95 = 0,7980</text>
+<rect x="230" y="590" width="1030" height="190" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="250" y="618" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Управленческая ёмкость MC (прил. 1)</text>
+<text x="250" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Занято штатных единиц на 31.12.2025</text>
+<rect x="250" y="650" width="260" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="258" y="670" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">68</text>
+<text x="502" y="670" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ед.</text>
+<text x="530" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Штатная численность</text>
+<rect x="530" y="650" width="200" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="538" y="670" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">80</text>
+<text x="722" y="670" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ед.</text>
+<text x="530" y="696" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">основная деятельность учреждения</text>
+<text x="750" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">Инфраструктура: есть</text>
+<rect x="750" y="650" width="150" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="758" y="670" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">24</text>
+<text x="892" y="670" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ед.</text>
+<text x="920" y="644" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="bold" text-anchor="start">дополнительно нужно (3 года)</text>
+<rect x="920" y="650" width="200" height="30" rx="4" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="928" y="670" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2328" font-weight="normal" text-anchor="start">6</text>
+<text x="1112" y="670" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="end">ед.</text>
+<text x="920" y="696" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">план рекреац. деятельности НП</text>
+<text x="250" y="760" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1a7f37" font-weight="bold" text-anchor="start">MP_Ч = 68 / 80 = 0,85    MP_И = 24 / (24 + 6) = 0,80    MC = 0,85 × 0,80 = 0,68</text>
+<rect x="230" y="800" width="1030" height="87" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<rect x="230" y="800" width="5" height="87" fill="#0969da"/>
+<text x="246" y="821" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0969da" font-weight="bold" text-anchor="start">Нормативные значения уровня ООПТ — свои для каждого коэффициента, подписываются в документе</text>
+<text x="246" y="840" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Меньше 1 года: Cf_soc = 1, Cf_socec = 1, MP_Ч = MP_И = 1.  Посетителей ≤ 1 000: Cf_soc = 1.  Больше 1 года, опросов не было: итоговый Cf_soc = 0,9 (п. 19), не 0,9⁴.</text>
+<text x="246" y="857" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Нет населённых пунктов ≤ 3 км: Cf_soccult = 1.  Правила 0,8 / 0,9 экологических факторов (п. 12) сюда не переносятся.</text>
+<text x="246" y="874" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">Ровно 1 год и опросов не было → решение специалиста.  У этой ООПТ (14 лет) все значения рассчитаны по данным.</text>
+<text x="230" y="935" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Источники: отчёт об опросе от 30.09.2025; журнал разрешений; журнал обращений; штатное расписание на 31.12.2025; план рекреационной деятельности.</text>
+<text x="230" y="971" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">Мокап. Все данные условные (демонстрационный пример из docs/validation-and-risks.md).</text>
+</svg>
